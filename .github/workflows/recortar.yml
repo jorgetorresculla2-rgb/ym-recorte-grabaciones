@@ -1,0 +1,47 @@
+name: Recortar grabación
+
+on:
+  workflow_dispatch:
+    inputs:
+      vimeo_id:
+        description: "Id del vídeo en Vimeo (solo números)"
+        required: true
+      inicio:
+        description: "Segundo donde empieza la formación (ej. 754, 12:34 o 1:02:03)"
+        required: true
+      fin:
+        description: "Segundo donde acaba (vacío = hasta el final)"
+        required: false
+        default: ""
+      modo:
+        description: "prueba = sube un vídeo nuevo para comparar · aplicar = reemplaza el original"
+        required: true
+        default: prueba
+        type: choice
+        options:
+          - prueba
+          - aplicar
+
+permissions:
+  contents: read
+
+concurrency:
+  group: recorte-${{ inputs.vimeo_id }}
+  cancel-in-progress: false
+
+jobs:
+  recortar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Recortar y subir a Vimeo
+        env:
+          VIMEO_TOKEN: ${{ secrets.VIMEO_TOKEN }}
+          VIMEO_ID: ${{ inputs.vimeo_id }}
+          INICIO: ${{ inputs.inicio }}
+          FIN: ${{ inputs.fin }}
+          MODO: ${{ inputs.modo }}
+        run: python3 scripts/recortar.py
