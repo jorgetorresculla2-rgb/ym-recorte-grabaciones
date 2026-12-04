@@ -1,0 +1,63 @@
+name: Medir silencios
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - analisis/lista.txt
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: silencios
+  cancel-in-progress: true
+
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Medir
+        env:
+          VIMEO_TOKEN: ${{ secrets.VIMEO_TOKEN }}
+          PARTE: ${{ matrix.parte }}
+          PARTES: 10
+        run: python3 scripts/silencios.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parte-${{ matrix.parte }}
+          path: salida/
+
+  juntar:
+    needs: medir
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: partes
+      - name: Juntar y guardar
+        run: |
+          python3 - <<'PY'
+          import glob, json
+          todo = {}
+          for f in glob.glob("partes/**/*.json", recursive=True):
+              todo.update(json.load(open(f)))
+          json.dump(todo, open("analisis/silencios.json", "w"))
+          print(len(todo), "vídeos")
+          PY
+          git config user.name "robot-silencios"
+          git config user.email "robot@users.noreply.github.com"
+          git add analisis/silencios.json
+          git commit -m "Resultado de silencios" || echo "sin cambios"
+          git push
