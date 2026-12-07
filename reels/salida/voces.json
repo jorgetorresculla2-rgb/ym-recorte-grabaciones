@@ -1,0 +1,138 @@
+{
+ "status": 200,
+ "error": "",
+ "total": 9,
+ "muestra": [
+  {
+   "voice_id": "70bc24b8126c446c8cf50fc1a01eb834",
+   "name": "Emiliano - Punchy & Confident",
+   "language": "es",
+   "gender": "male",
+   "locale": "es-MX",
+   "tags": [
+    "Young",
+    "Bright",
+    "Resonant"
+   ],
+   "preview_audio_url": "https://resource2.heygen.ai/voice_preview/w5rS9EKr5K9wa2TqmeqB.mp3",
+   "status": "ACTIVE"
+  },
+  {
+   "voice_id": "40ded5e9651a43a58b77f72699b95688",
+   "name": "Pelayo - Clear & Methodical",
+   "language": "es",
+   "gender": "male",
+   "locale": "es-ES",
+   "tags": [
+    "Young",
+    "Clear",
+    "Crisp",
+    "Bright"
+   ],
+   "preview_audio_url": "https://resource2.heygen.ai/voice_preview/nzcQvZTZtaTR2vQlUhyX.mp3",
+   "status": "ACTIVE"
+  },
+  {
+   "voice_id": "49d1050d0a764f1394587a6d2409ea80",
+   "name": "Justo - Professional",
+   "language": "es",
+   "gender": "male",
+   "tags": [
+    "Old",
+    "Chesty",
+    "Airy",
+    "Breathy",
+    "E-learning"
+   ],
+   "preview_audio_url": "https://resource.heygen.ai/text_to_speech/locale=model=id=uWzjybHt5UyHdogTZwHRWU.mp3",
+   "status": "ACTIVE"
+  },
+  {
+   "voice_id": "808183ead2aa4d57a4b5f432808bc73e",
+   "name": "Hernando - Clear & Measured",
+   "language": "es",
+   "gender": "male",
+   "locale": "es-CO",
+   "tags": [
+    "Mature",
+    "Clear",
+    "Warm",
+    "Full"
+   ],
+   "preview_audio_url": "https://resource2.heygen.ai/voice_preview/vieyOVLwrjAKPFJ03PKC.mp3",
+   "status": "ACTIVE"
+  },
+  {
+   "voice_id": "EaBtdO7gDhb1qR8wQblo",
+   "name": "Biblico - Voice 1",
+   "language": "es",
+   "gender": "male",
+   "tags": [
+    "Young",
+    "Mellow",
+    "Warm",
+    "Smooth"
+   ],
+   "preview_audio_url": "https://heygen-product.s3-accelerate.amazonaws.com/voice-design/previews/EaBtdO7gDhb1qR8wQblo.mp3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA3FLD4S3AUVE3T26R%2F20251004%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20251004T215627Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=3eed6680770b0a1238f1e29db72255cc35dcd49843b21b297f163696dbc462d7",
+   "status": "ACTIVE"
+  },
+  {
+   "voice_id": "JSBngGHrMfU1xs8HvMUx",
+   "name": "Gato - Voice 1",
+   "language": "es",
+   "gender": "male",
+   "tags": [
+    "Young",
+    "Smooth",
+    "Mellow",
+    "Bright"
+   ],
+   "preview_audio_url": "https://heygen-product.s3-accelerate.amazonaws.com/voice-design/previews/JSBngGHrMfU1xs8HvMUx.mp3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA3FLD4S3AUVE3T26R%2F20250929%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20250929T234822Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=f4735d28a7cbbe4f104931826910efc10cc45e4f435cca3d0e780e6db8d5b8ec",
+   "status": "ACTIVE"
+  },
+  {
+   "voice_id": "a30d6f524721470fb244e2ffd93501f9",
+   "name": "Facundo - Warm & Measured",
+   "language": "es",
+   "gender": "male",
+   "locale": "es-AR",
+   "tags": [
+    "Mature",
+    "Warm",
+    "Rich",
+    "Smooth"
+   ],
+   "preview_audio_url": "https://resource2.heygen.ai/voice_preview/ql1SrunVbOiRPg4oEf5P.mp3",
+   "status": "ACTIVE"
+  },
+  {
+   "voice_id": "a3c3ea2abe9f472f80c18d14f0141f1a",
+   "name": "Patricio - Smooth & Measured",
+   "language": "es",
+   "gender": "male",
+   "locale": "es-CL",
+   "tags": [
+    "Mature",
+    "Smooth",
+    "Warm",
+    "Resonant"
+   ],
+   "preview_audio_url": "https://resource2.heygen.ai/voice_preview/wyVa2PxgqcYGlkDeIS99.mp3",
+   "status": "ACTIVE"
+  },
+  {
+   "voice_id": "a9069d364b334dccabd3a824cf12aec5",
+   "name": "Florin - Polished",
+   "language": "es",
+   "gender": "male",
+   "tags": [
+    "Mature",
+    "Bright",
+    "Clear",
+    "Crisp"
+   ],
+   "preview_audio_url": "https://resource2.heygen.ai/voice_preview/Sqd0NF9yR9cYwjQdOwW9.mp3",
+   "status": "ACTIVE"
+  }
+ ]
+}
