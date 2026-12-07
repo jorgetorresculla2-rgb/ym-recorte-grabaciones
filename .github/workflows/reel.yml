@@ -1,0 +1,48 @@
+name: Reel Network Explicado
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'reels/*.json'
+  workflow_dispatch:
+    inputs:
+      guion:
+        description: "Ruta del guion (ej. reels/tipos-networkers-1.json)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reels
+  cancel-in-progress: false
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q pillow numpy
+      - name: Hacer reel
+        env:
+          HEYGEN_API_KEY: ${{ secrets.HEYGEN_API_KEY }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          GUION: ${{ inputs.guion }}
+        run: |
+          if [ -n "$GUION" ]; then LISTA="$GUION"; else LISTA=$(git diff --name-only HEAD~1 HEAD -- 'reels/*.json' | grep -v '^reels/salida/' || true); fi
+          echo "Guiones: $LISTA"
+          for g in $LISTA; do [ -f "$g" ] && python3 scripts/reel/hacer_reel.py "$g"; done
+      - name: Guardar resultado
+        if: always()
+        run: |
+          git config user.name "robot-reels"
+          git config user.email "robot-reels@users.noreply.github.com"
+          git add reels/salida || true
+          git diff --cached --quiet || (git commit -m "Reel generado" && git push)
