@@ -32,7 +32,7 @@ def http(url, data=None, headers=None, method=None, timeout=120):
 
 # ------------------------------------------------------------------ VOZ (HeyGen)
 def elegir_voz(key):
-    st, b = http('https://api.heygen.com/v3/models/audio/voices?type=public&limit=500', headers={'X-Api-Key': key})
+    st, b = http('https://api.heygen.com/v3/models/audio/voices?type=public&limit=50&language=es&gender=male', headers={'X-Api-Key': key})
     data = json.loads(b or b'{}')
     lista = data.get('data') or data.get('voices') or []
     if isinstance(lista, dict): lista = lista.get('voices') or lista.get('items') or []
@@ -40,12 +40,13 @@ def elegir_voz(key):
     resumen = []
     for v in lista:
         txt = json.dumps(v, ensure_ascii=False).lower()
-        resumen.append({k: v.get(k) for k in ('voice_id', 'id', 'name', 'language', 'gender', 'accent', 'locale') if k in v})
-    json.dump({'status': st, 'total': len(lista), 'muestra': resumen[:400]}, open(f'{SALIDA}/voces.json', 'w'), ensure_ascii=False, indent=1)
+        resumen.append({k: v.get(k) for k in ('voice_id', 'name', 'language', 'gender', 'locale', 'tags', 'preview_audio_url', 'status') if k in v})
+    json.dump({'status': st, 'error': (b[:300].decode('utf-8','ignore') if st != 200 else ''), 'total': len(lista), 'muestra': resumen[:400]}, open(f'{SALIDA}/voces.json', 'w'), ensure_ascii=False, indent=1)
     def score(v):
         t = json.dumps(v, ensure_ascii=False).lower(); s = 0
         if 'spanish' in t or '"es' in t or 'español' in t: s += 10
         if 'spain' in t or 'es-es' in t or 'castil' in t: s += 3
+        if '"active"' in t: s += 1
         if '"male"' in t: s += 2
         return s
     lista = sorted(lista, key=score, reverse=True)
