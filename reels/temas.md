@@ -1,0 +1,16 @@
+# Temas pendientes (el robot coge el primero sin marcar y lo marca con [x] y la fecha)
+- [x] (8/12) A · ¿Por qué tu familia no te apoya… y un desconocido sí? -> familia-no-apoya
+- [ ] A · El riesgo que nadie critica: abrir un bar «es valiente», probar el network «es ingenuo»
+- [ ] B · ¿Qué es el network marketing? En 1 minuto, sin humo
+- [ ] C · Tipos de networkers #1: el que se está «preparando» -> ya existe tipos-networkers-1 (publicar tal cual)
+- [ ] A · «Eso es una pirámide»: qué contestar sin enfadarte
+- [ ] B · Por qué existe el network marketing: la tienda que no gasta en anuncios
+- [ ] C · El error de mandar un audio de 5 minutos a un prospecto
+- [ ] A · «Está saturado»: lo que nadie te cuenta
+- [ ] C · Tipos de networkers #2: el que no hace seguimiento
+- [ ] A · ¿Y si sale mal? La pregunta que nadie se hace al revés
+- [ ] B · La diferencia entre vender y recomendar, en 1 minuto
+- [ ] C · El error de presentar sin preguntar primero
+- [ ] A · «Eso no funciona»… ¿lo intentaste o te lo contaron?
+- [ ] C · Tipos de networkers #3: el que quiere resultados en una semana
+- [ ] A · Lo que tu sponsor no te dice cuando te rindes
