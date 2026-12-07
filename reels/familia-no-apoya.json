@@ -1,0 +1,89 @@
+{
+ "slug": "familia-no-apoya",
+ "publicar": false,
+ "caption": "¿Por qué tu familia no te apoya… y un desconocido sí? 💔\n\nNo es que te quieran menos. Te conocen como eras antes.\nUn desconocido solo ve lo que haces hoy.\nTu constancia habla por ti.\n\n📩 Envíaselo a ese compañero que lo necesita hoy.\n\n#networkmarketing #emprendimiento #mentalidad #multinivel #liderazgo #redesdemercadeo",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": [
+    "¿POR QUÉ TU FAMILIA",
+    "NO TE APOYA?"
+   ],
+   "etiqueta": "…Y UN DESCONOCIDO SÍ",
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "worried"
+    }
+   ],
+   "voz": "¿Por qué tu familia no te apoya… y un desconocido sí?"
+  },
+  {
+   "fondo": "home",
+   "preguntas": true,
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "neutral"
+    }
+   ],
+   "destacar": [
+    "antes"
+   ],
+   "voz": "Tu familia no conoce a la persona que estás construyendo. Conoce a la de antes."
+  },
+  {
+   "fondo": "night",
+   "burbujas": true,
+   "personajes": [
+    {
+     "quien": "ana",
+     "cara": "smile",
+     "movil": true
+    }
+   ],
+   "destacar": [
+    "hoy",
+    "constancia"
+   ],
+   "voz": "Un desconocido solo ve lo que haces hoy: tu constancia, tus ganas de ayudar."
+  },
+  {
+   "fondo": "stage",
+   "calendario": {
+    "texto": "MES",
+    "de": 1,
+    "a": 6
+   },
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "smile"
+    }
+   ],
+   "destacar": [
+    "tiempo"
+   ],
+   "voz": "No te lo tomes como algo personal. A tu familia no se la convence con palabras… se la convence con el tiempo."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "ENVÍASELO A QUIEN LO NECESITE",
+   "sub": "Tu constancia habla por ti.",
+   "mini": "SIGUE PARA MÁS",
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "smile"
+    },
+    {
+     "quien": "ana",
+     "cara": "smile",
+     "movil": true
+    }
+   ],
+   "voz": "Envíaselo a ese compañero que lo necesita hoy. Y sígueme para más."
+  }
+ ],
+ "voz_id": "40ded5e9651a43a58b77f72699b95688"
+}
