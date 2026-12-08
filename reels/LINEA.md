@@ -20,3 +20,8 @@ Algoritmo (Mosseri): tiempo de visualización, «me gusta» y ENVÍOS por person
 - Cero cifras de dinero, rangos, plazos para ganar, «inversión», «rentabilidad», «ingresos pasivos», «libertad financiera», lujo.
 - Hablar de hábitos, habilidades, constancia, actividad. Nada de prometer resultados.
 - Nunca atacar a personas ni a otras empresas.
+
+## Reels de prueba (decisión de Jorge, 8/12/2026)
+- Los 6 primeros reels salen NORMALES (para que el perfil tenga contenido cuando alguien entre).
+- Del 7.º en adelante, el guion lleva "prueba": true → Instagram lo enseña solo a gente que no nos sigue y lo pasa al perfil automáticamente si funciona bien (graduation_strategy SS_PERFORMANCE).
+- Para probar dos ganchos del mismo tema: dos guiones con distinta portada y voz inicial, los dos como prueba, en días distintos. Apuntar en aprendizajes.md cuál pasó al perfil.

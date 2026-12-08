@@ -224,11 +224,17 @@ def escribir_wav(p, x, sr=44100):
     w.writeframes((x * 32767).astype(np.int16).tobytes()); w.close()
 
 # ------------------------------------------------------------------ INSTAGRAM
-def publicar(mp4, caption, token):
+def publicar(mp4, caption, token, prueba=False):
     q = lambda d: urllib.parse.urlencode(d).encode()
-    st, b = http(f'{GRAPH}/{IG_USER}/media', q({'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption,
-                                                'share_to_feed': 'true', 'thumb_offset': '600', 'access_token': token}),
-                 {'Content-Type': 'application/x-www-form-urlencoded'})
+    params = {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption,
+              'share_to_feed': 'true', 'thumb_offset': '600', 'access_token': token}
+    if prueba:  # reel de prueba: solo a no seguidores; pasa al perfil solo si funciona bien
+        params['trial_params'] = json.dumps({'graduation_strategy': 'SS_PERFORMANCE'})
+    st, b = http(f'{GRAPH}/{IG_USER}/media', q(params), {'Content-Type': 'application/x-www-form-urlencoded'})
+    if st != 200 and prueba:
+        log('Instagram no aceptó el reel de prueba, se publica normal:', b[:200])
+        params.pop('trial_params'); prueba = False
+        st, b = http(f'{GRAPH}/{IG_USER}/media', q(params), {'Content-Type': 'application/x-www-form-urlencoded'})
     if st != 200: raise SystemExit(f'Instagram (crear) {st}: {b[:300]!r}')
     cid = json.loads(b)['id']
     data = open(mp4, 'rb').read()
@@ -247,7 +253,7 @@ def publicar(mp4, caption, token):
     if st != 200: raise SystemExit(f'Instagram (publicar) {st}: {b[:300]!r}')
     mid = json.loads(b)['id']
     st, b = http(f'{GRAPH}/{mid}?' + urllib.parse.urlencode({'fields': 'permalink', 'access_token': token}))
-    return mid, json.loads(b).get('permalink')
+    return mid, json.loads(b).get('permalink'), prueba
 
 # ------------------------------------------------------------------ PRINCIPAL
 def main(ruta):
@@ -304,8 +310,8 @@ def main(ruta):
     if g.get('publicar') and not estado.get('permalink'):
         tok = os.environ.get('INSTAGRAM_TOKEN', '')
         if not tok: raise SystemExit('Falta INSTAGRAM_TOKEN')
-        mid, link = publicar(final, g.get('caption', ''), tok)
-        estado.update({'publicado': time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), 'media_id': mid, 'permalink': link})
+        mid, link, fue_prueba = publicar(final, g.get('caption', ''), tok, bool(g.get('prueba')))
+        estado.update({'publicado': time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), 'media_id': mid, 'permalink': link, 'reel_de_prueba': fue_prueba})
         log('PUBLICADO', link)
     json.dump(estado, open(estado_p, 'w'), ensure_ascii=False, indent=1)
     log('OK', final)
