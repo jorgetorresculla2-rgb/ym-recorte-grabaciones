@@ -1,6 +1,6 @@
 # Temas pendientes (el robot coge el primero sin marcar y lo marca con [x] y la fecha)
 - [x] (8/12) A · ¿Por qué tu familia no te apoya… y un desconocido sí? -> familia-no-apoya
-- [ ] A · El riesgo que nadie critica: abrir un bar «es valiente», probar el network «es ingenuo»
+- [x] (9/12) A · El riesgo que nadie critica: abrir un bar «es valiente», probar el network «es ingenuo» -> riesgo-nadie-critica
 - [ ] B · ¿Qué es el network marketing? En 1 minuto, sin humo
 - [ ] C · Tipos de networkers #1: el que se está «preparando» -> ya existe: mover reels/reserva/tipos-networkers-1.json a reels/ (el vídeo ya está en reels/salida)
 - [ ] A · «Eso es una pirámide»: qué contestar sin enfadarte

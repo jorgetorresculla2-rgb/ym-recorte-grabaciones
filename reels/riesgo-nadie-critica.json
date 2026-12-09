@@ -1,0 +1,44 @@
+{
+ "slug": "riesgo-nadie-critica",
+ "publicar": false,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "¿Por qué abrir un bar es «valiente»… y probar el network es «ingenuo»? 🤔\n\nLos dos son negocios. Los dos piden aprender, constancia y no rendirse.\nLa diferencia no está en el negocio, está en lo que la gente está acostumbrada a ver.\n\n📩 Envíaselo a alguien que está empezando algo.\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #mentalidad #redesdemercadeo #emprendedores",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["¿POR QUÉ UN BAR", "ES «VALIENTE»…"],
+   "etiqueta": "…Y EL NETWORK «INGENUO»?",
+   "personajes": [{"quien": "luis", "cara": "worried"}],
+   "voz": "Si abres un bar, eres valiente. Si pruebas el network marketing… eres un ingenuo. ¿Por qué?"
+  },
+  {
+   "fondo": "home",
+   "preguntas": true,
+   "personajes": [{"quien": "luis", "cara": "neutral"}],
+   "destacar": ["aplauden", "trabajo"],
+   "voz": "Al del bar todos le aplauden. Saben que un negocio necesita tiempo y mucho trabajo."
+  },
+  {
+   "fondo": "night",
+   "burbujas": true,
+   "personajes": [{"quien": "ana", "cara": "worried", "movil": true}],
+   "destacar": ["primera", "semana"],
+   "voz": "Pero si tú empiezas un negocio desde casa, te piden resultados la primera semana."
+  },
+  {
+   "fondo": "stage",
+   "calendario": {"texto": "MES", "de": 1, "a": 6},
+   "personajes": [{"quien": "luis", "cara": "smile"}],
+   "destacar": ["aprender", "constancia"],
+   "voz": "Los dos son negocios. Y los dos piden lo mismo: aprender, constancia y no rendirte cuando cuesta."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "ENVÍASELO A QUIEN EMPIEZA ALGO",
+   "sub": "Todo negocio se construye.",
+   "mini": "SIGUE PARA MÁS",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Envíaselo a alguien que está empezando algo. Y sígueme para más."
+  }
+ ]
+}
