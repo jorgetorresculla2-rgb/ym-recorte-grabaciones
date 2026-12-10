@@ -9,13 +9,17 @@ Pasos:
                    comparar antes de tocar nada. El original no se toca.
      - "aplicar":  lo sube como NUEVA VERSIÓN del mismo vídeo de Vimeo
                    (mismo enlace; la versión anterior queda en el historial).
+     - "renombrar": no recorta nada; solo cambia el título (TITULO) del vídeo.
+  Si llega TITULO y el modo es "aplicar" o "renombrar", también se cambia el
+  nombre del vídeo en Vimeo.
 
 Variables de entorno:
   VIMEO_TOKEN  (secreto del repositorio, nunca se imprime)
   VIMEO_ID     id del vídeo en Vimeo
   INICIO       segundo de inicio  (ej. 754, 12:34 o 1:02:03)
   FIN          segundo final (opcional; vacío = hasta el final)
-  MODO         "prueba" (por defecto) o "aplicar"
+  MODO         "prueba" (por defecto), "aplicar" o "renombrar"
+  TITULO       nuevo título del vídeo en Vimeo (opcional)
 """
 import json
 import os
@@ -91,20 +95,39 @@ def subir_tus(upload_link, ruta, token):
             aviso(f"  subido {offset * 100 // total}%")
 
 
+def renombrar(vid, titulo, token, obligatorio=False):
+    titulo = (titulo or "").strip()
+    if not titulo:
+        return
+    try:
+        peticion("PATCH", f"{API}/videos/{vid}", token, datos={"name": titulo[:128]})
+        aviso(f"TITULO CAMBIADO: el vídeo {vid} se llama ya «{titulo[:128]}».")
+    except SystemExit as e:
+        if obligatorio:
+            raise
+        aviso(f"AVISO TITULO: no se pudo cambiar el título ({e}). El recorte sí está hecho.")
+
+
 def main():
     token = os.environ.get("VIMEO_TOKEN", "").strip()
     vid = os.environ.get("VIMEO_ID", "").strip()
     modo = (os.environ.get("MODO") or "prueba").strip().lower()
+    titulo = os.environ.get("TITULO", "")
     ini = a_segundos(os.environ.get("INICIO"))
     fin = a_segundos(os.environ.get("FIN"))
     if not token:
         raise SystemExit("Falta el secreto VIMEO_TOKEN en el repositorio.")
     if not vid.isdigit():
         raise SystemExit("VIMEO_ID tiene que ser solo números.")
+    if modo not in ("prueba", "aplicar", "renombrar"):
+        raise SystemExit("MODO tiene que ser 'prueba', 'aplicar' o 'renombrar'.")
+    if modo == "renombrar":
+        if not titulo.strip():
+            raise SystemExit("Para renombrar hace falta TITULO.")
+        renombrar(vid, titulo, token, obligatorio=True)
+        return
     if ini is None:
         raise SystemExit("Falta INICIO.")
-    if modo not in ("prueba", "aplicar"):
-        raise SystemExit("MODO tiene que ser 'prueba' o 'aplicar'.")
 
     _, _, video = peticion("GET", f"{API}/videos/{vid}?fields=name,duration,download", token)
     nombre = video.get("name") or f"video-{vid}"
@@ -146,6 +169,7 @@ def main():
         _, _, ver = peticion("POST", f"{API}/videos/{vid}/versions", token, datos=datos)
         subir_tus(ver["upload"]["upload_link"], "recortado.mp4", token)
         aviso(f"APLICADO: el vídeo {vid} tiene ya la versión recortada (mismo enlace). La anterior queda en el historial de Vimeo.")
+        renombrar(vid, titulo, token)
 
 
 if __name__ == "__main__":

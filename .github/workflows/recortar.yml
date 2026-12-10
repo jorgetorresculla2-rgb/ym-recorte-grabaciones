@@ -7,20 +7,25 @@ on:
         description: "Id del vídeo en Vimeo (solo números)"
         required: true
       inicio:
-        description: "Segundo donde empieza la formación (ej. 754, 12:34 o 1:02:03)"
+        description: "Segundo donde empieza la formación (ej. 754, 12:34 o 1:02:03). En modo renombrar, pon 0"
         required: true
       fin:
         description: "Segundo donde acaba (vacío = hasta el final)"
         required: false
         default: ""
       modo:
-        description: "prueba = sube un vídeo nuevo para comparar · aplicar = reemplaza el original"
+        description: "prueba = sube un vídeo nuevo para comparar · aplicar = reemplaza el original · renombrar = solo cambia el título"
         required: true
         default: prueba
         type: choice
         options:
           - prueba
           - aplicar
+          - renombrar
+      titulo:
+        description: "Nuevo título del vídeo en Vimeo (vacío = no se cambia)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -36,6 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Instalar ffmpeg
+        if: inputs.modo != 'renombrar'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Recortar y subir a Vimeo
         env:
@@ -44,4 +50,5 @@ jobs:
           INICIO: ${{ inputs.inicio }}
           FIN: ${{ inputs.fin }}
           MODO: ${{ inputs.modo }}
+          TITULO: ${{ inputs.titulo }}
         run: python3 scripts/recortar.py
