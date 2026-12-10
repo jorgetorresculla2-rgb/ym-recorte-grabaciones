@@ -6,30 +6,71 @@
  "escenas": [
   {
    "tipo": "portada",
-   "titulo": ["¿QUÉ ES EL", "NETWORK MARKETING?"],
+   "titulo": [
+    "¿QUÉ ES EL",
+    "NETWORK MARKETING?"
+   ],
    "etiqueta": "EN 1 MINUTO, SIN HUMO",
-   "personajes": [{"quien": "luis", "cara": "neutral"}],
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "neutral"
+    }
+   ],
    "voz": "¿Qué es el network marketing? Te lo explico en un minuto. Sin humo."
   },
   {
    "fondo": "home",
    "preguntas": true,
-   "personajes": [{"quien": "luis", "cara": "smile"}],
-   "destacar": ["recomendaste"],
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "smile"
+    }
+   ],
+   "destacar": [
+    "recomendaste"
+   ],
    "voz": "Piensa en la última vez que recomendaste una serie o un restaurante. Lo hiciste porque te gustó."
   },
   {
    "fondo": "night",
-   "burbujas": true,
-   "personajes": [{"quien": "ana", "cara": "smile", "movil": true}],
-   "destacar": ["persona", "negocio"],
-   "voz": "El network marketing es eso mismo, de persona a persona. Pero como negocio."
+   "personajes": [
+    {
+     "quien": "ana",
+     "cara": "smile",
+     "movil": true
+    }
+   ],
+   "destacar": [
+    "persona",
+    "negocio"
+   ],
+   "voz": "El network marketing es eso mismo, de persona a persona. Pero como negocio.",
+   "contador": {
+    "texto": "RECOMENDACIONES",
+    "de": 0,
+    "a": 12,
+    "color": [
+     120,
+     230,
+     150
+    ]
+   }
   },
   {
    "fondo": "stage",
    "libros": true,
-   "personajes": [{"quien": "luis", "cara": "neutral"}],
-   "destacar": ["aprender", "constante"],
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "neutral"
+    }
+   ],
+   "destacar": [
+    "aprender",
+    "constante"
+   ],
    "voz": "No es magia ni atajos. Es aprender a comunicar, hacer seguimiento y ser constante."
   },
   {
@@ -37,7 +78,17 @@
    "etiqueta": "ENVÍASELO A QUIEN TE LO PREGUNTA",
    "sub": "Recomendar, pero como negocio.",
    "mini": "SIGUE PARA MÁS",
-   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "smile"
+    },
+    {
+     "quien": "ana",
+     "cara": "smile",
+     "movil": true
+    }
+   ],
    "voz": "Envíaselo a quien siempre te pregunta qué es eso. Y sígueme para más."
   }
  ]
