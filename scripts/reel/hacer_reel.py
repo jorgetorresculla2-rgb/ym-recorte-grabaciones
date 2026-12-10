@@ -236,18 +236,32 @@ def publicar(mp4, caption, token, prueba=False):
         params.pop('trial_params'); prueba = False
         st, b = http(f'{GRAPH}/{IG_USER}/media', q(params), {'Content-Type': 'application/x-www-form-urlencoded'})
     if st != 200: raise SystemExit(f'Instagram (crear) {st}: {b[:300]!r}')
-    cid = json.loads(b)['id']
+    # Instagram a veces falla al recibir o procesar el vídeo (ProcessingFailedError) aunque
+    # el archivo esté bien: se reintenta con un contenedor nuevo hasta 3 veces.
     data = open(mp4, 'rb').read()
-    st, b = http(f'https://rupload.facebook.com/ig-api-upload/v23.0/{cid}', data,
-                 {'Authorization': f'OAuth {token}', 'offset': '0', 'file_size': str(len(data))}, timeout=600)
-    if st != 200: raise SystemExit(f'Instagram (subir) {st}: {b[:300]!r}')
-    for _ in range(60):
-        time.sleep(10)
-        st, b = http(f'{GRAPH}/{cid}?' + urllib.parse.urlencode({'fields': 'status_code,status', 'access_token': token}))
-        sc = json.loads(b).get('status_code')
-        log('estado contenedor:', sc)
+    for intento in range(1, 4):
+        if intento > 1:
+            log(f'Reintento {intento}/3 en 60 s con un contenedor nuevo')
+            time.sleep(60)
+            st, b = http(f'{GRAPH}/{IG_USER}/media', q(params), {'Content-Type': 'application/x-www-form-urlencoded'})
+            if st != 200: raise SystemExit(f'Instagram (crear) {st}: {b[:300]!r}')
+        cid = json.loads(b)['id']
+        st, b = http(f'https://rupload.facebook.com/ig-api-upload/v23.0/{cid}', data,
+                     {'Authorization': f'OAuth {token}', 'offset': '0', 'file_size': str(len(data))}, timeout=600)
+        if st != 200:
+            log(f'Instagram (subir) {st}: {b[:300]!r}')
+            if intento == 3: raise SystemExit(f'Instagram (subir) {st} tras 3 intentos: {b[:300]!r}')
+            continue
+        sc = None
+        for _ in range(60):
+            time.sleep(10)
+            st, b = http(f'{GRAPH}/{cid}?' + urllib.parse.urlencode({'fields': 'status_code,status', 'access_token': token}))
+            sc = json.loads(b).get('status_code')
+            log('estado contenedor:', sc)
+            if sc in ('FINISHED', 'ERROR'): break
         if sc == 'FINISHED': break
-        if sc == 'ERROR': raise SystemExit(f'Instagram (procesar) {b[:300]!r}')
+        log(f'Instagram (procesar) {sc}: {b[:300]!r}')
+        if intento == 3: raise SystemExit(f'Instagram (procesar) tras 3 intentos: {b[:300]!r}')
     st, b = http(f'{GRAPH}/{IG_USER}/media_publish', q({'creation_id': cid, 'access_token': token}),
                  {'Content-Type': 'application/x-www-form-urlencoded'})
     if st != 200: raise SystemExit(f'Instagram (publicar) {st}: {b[:300]!r}')
