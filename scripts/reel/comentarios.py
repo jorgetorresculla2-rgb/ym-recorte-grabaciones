@@ -3,7 +3,7 @@
 # El repositorio es público: aquí NO se guardan nombres, usuarios ni textos de nadie, solo huellas (hash) de los comentarios ya atendidos y conteos.
 import os, json, re, hashlib, unicodedata, urllib.request, urllib.parse, datetime
 T = os.environ['INSTAGRAM_TOKEN']; IG = '17841434579287403'; G = 'https://graph.facebook.com/v23.0'
-PRUEBA = os.environ.get('MODO', 'real') != 'real'
+PRUEBA = os.environ.get('MODO', 'real') != 'real'  # 'prueba' o 'correo' no responden a nadie
 ESTADO = 'reels/salida/comentarios-estado.json'
 GUIA = 'https://jorgetorresculla2-rgb.github.io/ym-recorte-grabaciones/guia/'
 RESPUESTA = '¡Hecho! Te la acabo de mandar por privado 📩'
@@ -75,6 +75,17 @@ from email.mime.text import MIMEText
 from email.header import Header
 REMITE = 'jorgetorresculla2@gmail.com'; DESTINO = 'jorgetorresculla@gmail.com'
 PW = os.environ.get('GMAIL_APP_PASSWORD', '').replace(' ', '')
+
+if os.environ.get('MODO') == 'correo':
+    try:
+        msg = MIMEText('Prueba del robot de @networkexplicado: si te llega este correo, los avisos de interesados funcionan. ✅', 'plain', 'utf-8')
+        msg['Subject'] = Header('✅ Prueba: el robot de @networkexplicado ya puede avisarte', 'utf-8'); msg['From'] = REMITE; msg['To'] = DESTINO
+        with smtplib.SMTP_SSL('smtp.gmail.com', 465, context=ssl.create_default_context(), timeout=30) as s:
+            s.login(REMITE, PW); s.sendmail(REMITE, [DESTINO], msg.as_string())
+        print('CORREO DE PRUEBA ENVIADO')
+    except Exception as e:
+        print('ERROR correo de prueba:', type(e).__name__, str(e)[:120])
+    raise SystemExit(0)
 avisados = set(est.get('leads', []))
 conv = req(f'{IG}/conversations', platform='instagram', limit=25,
            fields='id,updated_time,messages.limit(15){id,message,created_time,from}')

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "real o prueba (prueba no responde a nadie)"
+        description: "real, prueba (no responde a nadie) o correo (solo manda un correo de prueba a Jorge)"
         default: real
 
 permissions:
