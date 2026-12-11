@@ -3,6 +3,7 @@
 - 2026-12-08 · familia-no-apoya · tipo A · publicado (normal) https://www.instagram.com/reel/DgslnsjgctG/
 - 2026-12-09 · riesgo-nadie-critica · tipo A · NO publicado: Instagram 400 ProcessingFailedError al subir (run 48366803310) → publicado 2026-12-10 22:00 https://www.instagram.com/reel/DgyEnoBs719/
 - 2026-12-10 · que-es-network · tipo B · publicado (normal) https://www.instagram.com/reel/Dgxu_uyv4zy/
+- 2026-12-11 · tipos-networkers-1 · tipo C · publicado (normal) https://www.instagram.com/reel/Dg0TzEySlht/
 
 ## Análisis 11/12 (primer análisis con estadísticas)
 | Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
