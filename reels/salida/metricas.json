@@ -1,18 +1,34 @@
 {
- "actualizado": "2026-12-10 06:55 UTC",
+ "actualizado": "2026-12-11 06:47 UTC",
  "cuenta": {
   "id": "17841434579287403",
-  "followers_count": 0,
-  "media_count": 1,
+  "followers_count": 3,
+  "media_count": 3,
   "username": "networkexplicado"
  },
  "error_media": null,
  "reels": [
   {
+   "fecha": "2026-12-10T21:02:14+0000",
+   "enlace": "https://www.instagram.com/reel/DgyEnoBs719/",
+   "titulo": "¿Por qué abrir un bar es «valiente»… y probar el network es «ingenuo»? 🤔",
+   "likes": 1,
+   "comentarios": 0,
+   "insights_error": "(#10) Application does not have permission for this action"
+  },
+  {
+   "fecha": "2026-12-10T17:53:20+0000",
+   "enlace": "https://www.instagram.com/reel/Dgxu_uyv4zy/",
+   "titulo": "¿Qué es el network marketing? En 1 minuto, sin humo 👇",
+   "likes": 1,
+   "comentarios": 0,
+   "insights_error": "(#10) Application does not have permission for this action"
+  },
+  {
    "fecha": "2026-12-08T17:55:13+0000",
    "enlace": "https://www.instagram.com/reel/DgslnsjgctG/",
    "titulo": "¿Por qué tu familia no te apoya… y un desconocido sí? 💔",
-   "likes": 2,
+   "likes": 4,
    "comentarios": 0,
    "insights_error": "(#10) Application does not have permission for this action"
   }
