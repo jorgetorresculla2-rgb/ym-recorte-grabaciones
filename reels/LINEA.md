@@ -11,7 +11,8 @@ Algoritmo (Mosseri): tiempo de visualización, «me gusta» y ENVÍOS por person
 ## Reglas de cada reel
 - 18–35 s. Gancho en el primer segundo: la portada es una pregunta o contradicción con la última línea en rojo.
 - 4–6 escenas. Frases cortas habladas (la voz es «Pelayo», es-ES). Destaca 1–2 palabras por escena.
-- Cierre con «Envíaselo a…» o «Etiqueta a…» y «Sígueme para más».
+- Cierre (desde el 11/12/2026, decisión de Jorge): la escena final (tipo cta) dice «Comenta GUÍA y te mando por privado los siete errores del networker nuevo» (etiqueta «COMENTA «GUÍA»», sub corto de máx. 28 caracteres, p. ej. «Y te mando la guía gratis.»), y si cabe «Envíaselo a…» o «Sígueme para más». El robot de comentarios (workflow «Comentarios Network Explicado», cada 10 min) responde a quien comenta GUÍA con la guía https://jorgetorresculla2-rgb.github.io/ym-recorte-grabaciones/guia/ y 3 preguntas, y avisa a Jorge por correo de quien contesta.
+- Caption: incluir siempre la línea «👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».»
 - Caption: primera línea = el gancho; 3–4 líneas; CTA de enviar; 5–7 hashtags (#networkmarketing #multinivel #emprendimiento #mentalidad #redesdemercadeo…).
 - Rotar tipos: A, B, C, A, B, A, C…
 
