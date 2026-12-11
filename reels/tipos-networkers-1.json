@@ -2,7 +2,7 @@
  "slug": "tipos-networkers-1",
  "publicar": false,
  "voz_id": "40ded5e9651a43a58b77f72699b95688",
- "caption": "Tipos de networkers #1: el que se está «preparando» 📚\n\nLleva meses estudiando… y todavía no ha invitado a nadie.\nLa seguridad no llega esperando. Llega haciendo.\n\n👇 Etiqueta a un «Luis» (con cariño)\nSígueme para ver el #2.\n\n#networkmarketing #emprendimiento #mentalidad #ventas #liderazgo #multinivel",
+ "caption": "Tipos de networkers #1: el que se está «preparando» 📚\n\nLleva meses estudiando… y todavía no ha invitado a nadie.\nLa seguridad no llega esperando. Llega haciendo.\n\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nY etiqueta a un «Luis» (con cariño). Sígueme para ver el #2.\n\n#networkmarketing #emprendimiento #mentalidad #ventas #liderazgo #multinivel",
  "escenas": [
   {
    "tipo": "portada",
@@ -87,8 +87,8 @@
   },
   {
    "tipo": "cta",
-   "etiqueta": "ETIQUETA A UN «LUIS»",
-   "sub": "La seguridad llega haciendo.",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Te mando gratis los 7 errores del networker nuevo.",
    "mini": "SIGUE PARA VER EL #2",
    "personajes": [
     {
@@ -101,7 +101,7 @@
      "movil": true
     }
    ],
-   "voz": "Etiqueta a un Luis. Y sígueme para ver el número dos."
+   "voz": "¿Te has visto en Luis? Comenta GUÍA y te mando por privado los siete errores del networker nuevo."
   }
  ]
 }
