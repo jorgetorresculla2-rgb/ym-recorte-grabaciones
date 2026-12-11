@@ -1,0 +1,35 @@
+name: Comentarios Network Explicado
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "real o prueba (prueba no responde a nadie)"
+        default: real
+
+permissions:
+  contents: write
+
+concurrency:
+  group: comentarios
+  cancel-in-progress: false
+
+jobs:
+  comentarios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Responder a quien comenta GUÍA
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          MODO: ${{ github.event.inputs.modo || 'real' }}
+        run: python3 scripts/reel/comentarios.py
+      - name: Guardar estado (solo huellas y conteos)
+        run: |
+          git config user.name "robot-reels"
+          git config user.email "robot-reels@users.noreply.github.com"
+          git add reels/salida/comentarios-estado.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Comentarios: estado" && git pull --rebase -q && git push)
