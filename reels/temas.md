@@ -2,7 +2,7 @@
 - [x] (8/12) A · ¿Por qué tu familia no te apoya… y un desconocido sí? -> familia-no-apoya
 - [x] (9/12) A · El riesgo que nadie critica: abrir un bar «es valiente», probar el network «es ingenuo» -> riesgo-nadie-critica
 - [x] (10/12) B · ¿Qué es el network marketing? En 1 minuto, sin humo -> que-es-network
-- [ ] C · Tipos de networkers #1: el que se está «preparando» -> ya existe: mover reels/reserva/tipos-networkers-1.json a reels/ (el vídeo ya está en reels/salida)
+- [x] (11/12) C · Tipos de networkers #1: el que se está «preparando» -> tipos-networkers-1
 - [ ] A · «Eso es una pirámide»: qué contestar sin enfadarte
 - [ ] B · Por qué existe el network marketing: la tienda que no gasta en anuncios
 - [ ] C · El error de mandar un audio de 5 minutos a un prospecto
