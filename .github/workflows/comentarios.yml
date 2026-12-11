@@ -26,6 +26,7 @@ jobs:
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           MODO: ${{ github.event.inputs.modo || 'real' }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python3 scripts/reel/comentarios.py
       - name: Guardar estado (solo huellas y conteos)
         run: |
