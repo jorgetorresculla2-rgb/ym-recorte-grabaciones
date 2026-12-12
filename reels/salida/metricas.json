@@ -1,13 +1,26 @@
 {
- "actualizado": "2026-12-11 16:50 UTC",
+ "actualizado": "2026-12-12 06:38 UTC",
  "cuenta": {
   "id": "17841434579287403",
   "followers_count": 3,
-  "media_count": 3,
+  "media_count": 4,
   "username": "networkexplicado"
  },
  "error_media": null,
  "reels": [
+  {
+   "fecha": "2026-12-11T17:53:22+0000",
+   "enlace": "https://www.instagram.com/reel/Dg0TzEySlht/",
+   "titulo": "Tipos de networkers #1: el que se está «preparando» 📚",
+   "likes": 1,
+   "comentarios": 0,
+   "views": 11,
+   "reach": 7,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6740
+  },
   {
    "fecha": "2026-12-10T21:02:14+0000",
    "enlace": "https://www.instagram.com/reel/DgyEnoBs719/",
