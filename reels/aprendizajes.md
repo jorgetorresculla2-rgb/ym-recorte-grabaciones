@@ -25,3 +25,4 @@
 - Casi sin cambios desde ayer: los reels se estancan tras 1–2 días. Siguen 3 reels con 24 h: el tipo A (contradicción) sigue con ~2,5× el alcance del B. Tendencia, no regla todavía.
 - El mejor % visto sigue siendo el de la contradicción completa en la 1.ª frase (riesgo-nadie-critica, 29 %). Todos se caen a los 6–8 s.
 - Hoy (tipo A, que además toca por rotación): contradicción en la 1.ª frase («cuanto más te defiendes… peor»), 2.ª escena = situación concreta y actual (cena familiar con el cuñado), frases más cortas por escena (salió en 25,7 s: la llamada final doble alarga el cierre a 8 s; vigilar si eso baja el % visto) y cierre doble: «Envíaselo a quien tenga cena familiar estas fiestas» (a quién y por qué) + Comenta GUÍA.
+- 2026-12-12 · eso-es-una-piramide · tipo A · publicado https://www.instagram.com/reel/Dg24nArBKqQ/
