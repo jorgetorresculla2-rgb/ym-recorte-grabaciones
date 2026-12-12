@@ -1,0 +1,43 @@
+{
+ "slug": "eso-es-una-piramide",
+ "publicar": false,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "«Eso es una pirámide»… y cuanto más te defiendes, peor. 🤐\n\nNo hace falta discutir ni enfadarte. Pregunta, escucha y deja que cada uno se informe y decida.\n\n📩 Envíaselo a quien tenga cena familiar estas fiestas.\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #mentalidad #redesdemercadeo #comunicacion",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["«ESO ES UNA", "PIRÁMIDE»"],
+   "etiqueta": "QUÉ CONTESTAR SIN ENFADARTE",
+   "personajes": [{"quien": "luis", "cara": "worried"}],
+   "voz": "Te dicen: eso es una pirámide. Y cuanto más te defiendes… peor."
+  },
+  {
+   "fondo": "home",
+   "burbujas": true,
+   "personajes": [{"quien": "luis", "cara": "worried"}],
+   "destacar": ["cuñado", "diez"],
+   "voz": "Cena familiar. Tu cuñado lo suelta y tú te pasas diez minutos dando explicaciones."
+  },
+  {
+   "fondo": "stage",
+   "preguntas": true,
+   "personajes": [{"quien": "ana", "cara": "smile"}],
+   "destacar": ["pregunta"],
+   "voz": "Ana hace otra cosa. Sonríe y pregunta: ¿qué es para ti una pirámide?"
+  },
+  {
+   "fondo": "night",
+   "personajes": [{"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["escucha", "decida"],
+   "voz": "Escucha sin discutir. Y le invita a informarse por su cuenta y que decida él."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ENVÍASELO ANTES DE LA CENA",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Envíaselo a quien tenga cena familiar estas fiestas. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}

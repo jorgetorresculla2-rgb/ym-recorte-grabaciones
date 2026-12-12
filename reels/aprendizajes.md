@@ -14,3 +14,14 @@
 - Los dos tipo A (contradicción / «por qué…») tienen más del doble de alcance que el tipo B explicativo. Aún son pocos datos (3 reels): tendencia, no regla.
 - Todos pierden a la gente hacia los 6–8 s (~25–30 % del vídeo): el gancho de la portada funciona, pero la 2.ª escena no retiene. Mañana: la contradicción entera en la primera frase y la 2.ª escena con una imagen/situación concreta (no explicación).
 - Compartidos y guardados muy bajos: cierre con «Envíaselo a…» más concreto (a quién y por qué).
+
+## Análisis 12/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| familia-no-apoya | A | 23,5 s | 134 | 118 | 6,2 s | 26 % | 1,7 |
+| riesgo-nadie-critica | A | 26,0 s | 122 | 102 | 7,7 s | 29 % | 1,0 |
+| que-es-network | B | 24,9 s | 51 | 41 | 6,0 s | 24 % | 2,4 |
+| tipos-networkers-1 (<24 h, aún crece) | C | 22,9 s | 29 | 20 | 6,5 s | 28 % | 5,0 |
+- Casi sin cambios desde ayer: los reels se estancan tras 1–2 días. Siguen 3 reels con 24 h: el tipo A (contradicción) sigue con ~2,5× el alcance del B. Tendencia, no regla todavía.
+- El mejor % visto sigue siendo el de la contradicción completa en la 1.ª frase (riesgo-nadie-critica, 29 %). Todos se caen a los 6–8 s.
+- Hoy (tipo A, que además toca por rotación): contradicción en la 1.ª frase («cuanto más te defiendes… peor»), 2.ª escena = situación concreta y actual (cena familiar con el cuñado), voz más corta (~55 palabras, objetivo ~20 s) y cierre doble: «Envíaselo a quien tenga cena familiar estas fiestas» (a quién y por qué) + Comenta GUÍA.
