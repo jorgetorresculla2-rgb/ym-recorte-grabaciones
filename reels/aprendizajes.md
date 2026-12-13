@@ -26,3 +26,16 @@
 - El mejor % visto sigue siendo el de la contradicción completa en la 1.ª frase (riesgo-nadie-critica, 29 %). Todos se caen a los 6–8 s.
 - Hoy (tipo A, que además toca por rotación): contradicción en la 1.ª frase («cuanto más te defiendes… peor»), 2.ª escena = situación concreta y actual (cena familiar con el cuñado), frases más cortas por escena (salió en 25,7 s: la llamada final doble alarga el cierre a 8 s; vigilar si eso baja el % visto) y cierre doble: «Envíaselo a quien tenga cena familiar estas fiestas» (a quién y por qué) + Comenta GUÍA.
 - 2026-12-12 · eso-es-una-piramide · tipo A · publicado https://www.instagram.com/reel/Dg24nArBKqQ/
+
+## Análisis 13/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| familia-no-apoya | A | 23,5 s | 134 | 119 | 6,2 s | 26 % | 1,7 |
+| riesgo-nadie-critica | A | 26,0 s | 122 | 102 | 7,7 s | 29 % | 1,0 |
+| que-es-network | B | 24,9 s | 51 | 41 | 6,0 s | 24 % | 2,4 |
+| tipos-networkers-1 | C | 22,9 s | 32 | 23 | 5,9 s | 26 % | 4,3 |
+| eso-es-una-piramide (22 h, aún crece) | A | 25,9 s | 138 | 115 | 10,5 s | 41 % | 0,9 |
+- Ya hay 4 reels con 24 h y la tendencia se confirma: los tipo A (contradicción / dolor del networker) tienen 2,5–5× el alcance de B y C. Los C/B tienen más interacciones por alcance, pero sobre muy poca gente (1 compartido = 4 puntos).
+- Pirámide (aún <24 h) ya es el que más visualizaciones tiene y retiene mucho mejor (41 % vs 24–29 %): gancho «Te dicen: X… y Y», contradicción completa en la 1.ª frase + 2.ª escena con situación concreta y cotidiana. Lo copio.
+- Compartidos y guardados siguen casi a cero en todos (cuenta con 3 seguidores): el «Envíaselo a…» todavía no arranca.
+- Hoy: tipo A (rinde más y los 2 últimos fueron C y A) → «Está saturado». Mismo molde que pirámide: «Te dicen: eso está saturado» + contradicción en la 1.ª frase, 2.ª escena = la calle con tres cafeterías, ~25 s, y «Envíaselo» a una persona concreta (el amigo que cree que ya llega tarde) + GUÍA.

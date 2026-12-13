@@ -1,0 +1,43 @@
+{
+ "slug": "esta-saturado",
+ "publicar": false,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "«Eso está saturado»… curioso: nadie dice lo mismo de las cafeterías. ☕\n\nEn tu calle hay varias y siempre hay una llena. No por ser la primera: por cómo trata a la gente. Escuchar, explicar y acompañar se aprende.\n\n📩 Envíaselo al amigo que cree que ya llega tarde.\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #mentalidad #redesdemercadeo #confianza",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["«ESO ESTÁ", "SATURADO»"],
+   "etiqueta": "LO QUE NADIE TE CUENTA",
+   "personajes": [{"quien": "luis", "cara": "worried"}],
+   "voz": "Te dicen: eso está saturado. Curioso… nadie dice lo mismo de las cafeterías."
+  },
+  {
+   "fondo": "home",
+   "burbujas": true,
+   "personajes": [{"quien": "luis", "cara": "neutral"}],
+   "destacar": ["tres", "llena"],
+   "voz": "En tu calle hay tres cafeterías. Y aun así, siempre hay una llena."
+  },
+  {
+   "fondo": "stage",
+   "preguntas": true,
+   "personajes": [{"quien": "ana", "cara": "smile"}],
+   "destacar": ["confianza"],
+   "voz": "¿Por qué esa? Por cómo te trata. Por la confianza. No por ser la primera."
+  },
+  {
+   "fondo": "night",
+   "personajes": [{"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["escuchas", "aprende"],
+   "voz": "En el network pasa igual: cuenta cómo escuchas, explicas y acompañas. Y eso se aprende."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ENVÍASELO A QUIEN DUDA",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Envíaselo al amigo que cree que ya llega tarde. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}

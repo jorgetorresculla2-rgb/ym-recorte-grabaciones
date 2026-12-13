@@ -6,7 +6,7 @@
 - [x] (12/12) A · «Eso es una pirámide»: qué contestar sin enfadarte -> eso-es-una-piramide
 - [ ] B · Por qué existe el network marketing: la tienda que no gasta en anuncios
 - [ ] C · El error de mandar un audio de 5 minutos a un prospecto
-- [ ] A · «Está saturado»: lo que nadie te cuenta
+- [x] (13/12) A · «Está saturado»: lo que nadie te cuenta -> esta-saturado
 - [ ] C · Tipos de networkers #2: el que no hace seguimiento
 - [ ] A · ¿Y si sale mal? La pregunta que nadie se hace al revés
 - [ ] B · La diferencia entre vender y recomendar, en 1 minuto
