@@ -39,3 +39,4 @@
 - Pirámide (aún <24 h) ya es el que más visualizaciones tiene y retiene mucho mejor (41 % vs 24–29 %): gancho «Te dicen: X… y Y», contradicción completa en la 1.ª frase + 2.ª escena con situación concreta y cotidiana. Lo copio.
 - Compartidos y guardados siguen casi a cero en todos (cuenta con 3 seguidores): el «Envíaselo a…» todavía no arranca.
 - Hoy: tipo A (rinde más y los 2 últimos fueron C y A) → «Está saturado». Mismo molde que pirámide: «Te dicen: eso está saturado» + contradicción en la 1.ª frase, 2.ª escena = la calle con tres cafeterías, ~25 s, y «Envíaselo» a una persona concreta (el amigo que cree que ya llega tarde) + GUÍA.
+- 2026-12-13 · esta-saturado · tipo A · publicado https://www.instagram.com/reel/Dg5dZdmynWP/ (el workflow publicó pero no pudo guardar el permalink por choque de push; lo anotó el robot de publicación)

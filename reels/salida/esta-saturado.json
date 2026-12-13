@@ -3,5 +3,9 @@
  "voz_nombre": null,
  "slug": "esta-saturado",
  "duracion": 27.9,
- "generado": "2026-12-13 15:43 UTC"
+ "generado": "2026-12-13 15:43 UTC",
+ "publicado": "2026-12-13 17:53 UTC",
+ "permalink": "https://www.instagram.com/reel/Dg5dZdmynWP/",
+ "reel_de_prueba": false,
+ "nota": "permalink copiado del log del workflow (run 49143122631): el push de «Reel generado» falló por choque con «Comentarios: estado»"
 }
