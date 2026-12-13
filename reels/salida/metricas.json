@@ -1,25 +1,38 @@
 {
- "actualizado": "2026-12-12 15:41 UTC",
+ "actualizado": "2026-12-13 07:11 UTC",
  "cuenta": {
   "id": "17841434579287403",
   "followers_count": 3,
-  "media_count": 4,
+  "media_count": 5,
   "username": "networkexplicado"
  },
  "error_media": null,
  "reels": [
+  {
+   "fecha": "2026-12-12T17:53:33+0000",
+   "enlace": "https://www.instagram.com/reel/Dg24nArBKqQ/",
+   "titulo": "«Eso es una pirámide»… y cuanto más te defiendes, peor. 🤐",
+   "likes": 1,
+   "comentarios": 0,
+   "views": 138,
+   "reach": 115,
+   "shares": 0,
+   "saved": 1,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 10494
+  },
   {
    "fecha": "2026-12-11T17:53:22+0000",
    "enlace": "https://www.instagram.com/reel/Dg0TzEySlht/",
    "titulo": "Tipos de networkers #1: el que se está «preparando» 📚",
    "likes": 1,
    "comentarios": 0,
-   "views": 29,
-   "reach": 20,
+   "views": 32,
+   "reach": 23,
    "shares": 1,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 6532
+   "ig_reels_avg_watch_time": 5888
   },
   {
    "fecha": "2026-12-10T21:02:14+0000",
@@ -51,13 +64,13 @@
    "fecha": "2026-12-08T17:55:13+0000",
    "enlace": "https://www.instagram.com/reel/DgslnsjgctG/",
    "titulo": "¿Por qué tu familia no te apoya… y un desconocido sí? 💔",
-   "likes": 4,
+   "likes": 5,
    "comentarios": 0,
    "views": 134,
-   "reach": 118,
+   "reach": 119,
    "shares": 2,
    "saved": 0,
-   "total_interactions": 6,
+   "total_interactions": 7,
    "ig_reels_avg_watch_time": 6223
   }
  ]
