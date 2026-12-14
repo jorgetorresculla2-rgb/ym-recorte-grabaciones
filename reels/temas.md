@@ -4,7 +4,7 @@
 - [x] (10/12) B · ¿Qué es el network marketing? En 1 minuto, sin humo -> que-es-network
 - [x] (11/12) C · Tipos de networkers #1: el que se está «preparando» -> tipos-networkers-1
 - [x] (12/12) A · «Eso es una pirámide»: qué contestar sin enfadarte -> eso-es-una-piramide
-- [ ] B · Por qué existe el network marketing: la tienda que no gasta en anuncios
+- [x] (14/12) B · Por qué existe el network marketing: la tienda que no gasta en anuncios -> por-que-existe-network
 - [ ] C · El error de mandar un audio de 5 minutos a un prospecto
 - [x] (13/12) A · «Está saturado»: lo que nadie te cuenta -> esta-saturado
 - [ ] C · Tipos de networkers #2: el que no hace seguimiento

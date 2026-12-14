@@ -1,0 +1,44 @@
+{
+ "slug": "por-que-existe-network",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "¿Por qué existe el network marketing? Porque tú ya lo haces… sin saberlo. 🍿\n\nRecomiendas una serie o un restaurante y tus amigos van. Las marcas pagan anuncios para conseguir justo eso. El network cambia el anuncio por personas que recomiendan. Y recomendar bien se aprende.\n\n📩 Envíaselo a quien siempre te pregunta «¿y eso qué es?».\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #mentalidad #redesdemercadeo #recomendacion",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["¿POR QUÉ EXISTE", "EL NETWORK?"],
+   "etiqueta": "EN 1 MINUTO, SIN HUMO",
+   "personajes": [{"quien": "luis", "cara": "worried"}],
+   "voz": "¿Por qué existe el network marketing? Porque tú ya lo haces… sin saberlo."
+  },
+  {
+   "fondo": "home",
+   "burbujas": true,
+   "personajes": [{"quien": "luis", "cara": "smile", "movil": true}],
+   "destacar": ["serie", "restaurante"],
+   "voz": "Esa serie. Ese restaurante. Se lo cuentas a tus amigos… y van."
+  },
+  {
+   "fondo": "stage",
+   "preguntas": true,
+   "personajes": [{"quien": "ana", "cara": "neutral"}],
+   "destacar": ["anuncios", "confianza"],
+   "voz": "Las marcas pagan anuncios para conseguir justo eso: que alguien de confianza hable de ellas."
+  },
+  {
+   "fondo": "night",
+   "personajes": [{"quien": "ana", "cara": "smile", "movil": true}],
+   "destacar": ["recomiendan", "aprende"],
+   "voz": "El network cambia el anuncio por personas que recomiendan. Y recomendar bien se aprende."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ENVÍASELO A QUIEN PREGUNTA",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Envíaselo a quien te pregunta qué haces. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}

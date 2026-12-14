@@ -40,3 +40,17 @@
 - Compartidos y guardados siguen casi a cero en todos (cuenta con 3 seguidores): el «Envíaselo a…» todavía no arranca.
 - Hoy: tipo A (rinde más y los 2 últimos fueron C y A) → «Está saturado». Mismo molde que pirámide: «Te dicen: eso está saturado» + contradicción en la 1.ª frase, 2.ª escena = la calle con tres cafeterías, ~25 s, y «Envíaselo» a una persona concreta (el amigo que cree que ya llega tarde) + GUÍA.
 - 2026-12-13 · esta-saturado · tipo A · publicado https://www.instagram.com/reel/Dg5dZdmynWP/ (el workflow publicó pero no pudo guardar el permalink por choque de push; lo anotó el robot de publicación)
+
+## Análisis 14/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| familia-no-apoya | A | 23,5 s | 134 | 120 | 6,2 s | 26 % | 1,7 |
+| riesgo-nadie-critica | A | 26,0 s | 125 | 105 | 7,9 s | 30 % | 1,0 |
+| que-es-network | B | 24,9 s | 51 | 42 | 6,0 s | 24 % | 2,4 |
+| tipos-networkers-1 | C | 22,9 s | 32 | 23 | 5,9 s | 26 % | 4,3 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| esta-saturado (22 h, aún crece) | A | 27,9 s | 123 | 104 | 8,6 s | 31 % | 1,0 |
+- Con 5 reels de 24 h se confirma: los tipo A llegan a 100–120 personas; B y C a 20–40. Pirámide sigue siendo el que mejor retiene (41 %): «Te dicen: X… y Y» con la contradicción ENTERA en la 1.ª frase y 2.ª escena con una persona en un momento cotidiano (el cuñado en la cena).
+- Saturado (aún <24 h) va bien en alcance pero retiene menos (31 %): la contradicción llegaba en la 2.ª frase («Curioso…»), la 2.ª escena era una comparación (cafeterías) y no una persona, y duró casi 28 s.
+- Compartidos y guardados siguen casi a cero (cuenta con 3 seguidores).
+- Hoy: los 2 últimos fueron A, así que no repito tipo y toca el primer tema pendiente (B, «Por qué existe el network»). Para que el B no se hunda le pongo gancho de A: pregunta + contradicción en la MISMA primera frase («…porque tú ya lo haces sin saberlo»), 2.ª escena = tú recomendando una serie o un restaurante a tus amigos, frases más cortas para quedar en ~24–25 s, y «Envíaselo a quien te pregunta qué haces». Es el 7.º reel → sale como reel de prueba (solo a no seguidores).
