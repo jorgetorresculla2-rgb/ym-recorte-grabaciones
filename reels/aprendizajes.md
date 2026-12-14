@@ -54,3 +54,4 @@
 - Saturado (aún <24 h) va bien en alcance pero retiene menos (31 %): la contradicción llegaba en la 2.ª frase («Curioso…»), la 2.ª escena era una comparación (cafeterías) y no una persona, y duró casi 28 s.
 - Compartidos y guardados siguen casi a cero (cuenta con 3 seguidores).
 - Hoy: los 2 últimos fueron A, así que no repito tipo y toca el primer tema pendiente (B, «Por qué existe el network»). Para que el B no se hunda le pongo gancho de A: pregunta + contradicción en la MISMA primera frase («…porque tú ya lo haces sin saberlo»), 2.ª escena = tú recomendando una serie o un restaurante a tus amigos, frases más cortas para quedar en ~24–25 s, y «Envíaselo a quien te pregunta qué haces». Es el 7.º reel → sale como reel de prueba (solo a no seguidores).
+- 2026-12-14 · por-que-existe-network · tipo B · publicado https://www.instagram.com/reel/Dg8CKFxv1U9/ (guion con "prueba": true pero el workflow lo registró como reel_de_prueba: false)
