@@ -1,13 +1,26 @@
 {
- "actualizado": "2026-12-13 15:41 UTC",
+ "actualizado": "2026-12-14 07:11 UTC",
  "cuenta": {
   "id": "17841434579287403",
   "followers_count": 3,
-  "media_count": 5,
+  "media_count": 6,
   "username": "networkexplicado"
  },
  "error_media": null,
  "reels": [
+  {
+   "fecha": "2026-12-13T17:53:29+0000",
+   "enlace": "https://www.instagram.com/reel/Dg5dZdmynWP/",
+   "titulo": "«Eso está saturado»… curioso: nadie dice lo mismo de las cafeterías. ☕",
+   "likes": 3,
+   "comentarios": 0,
+   "views": 123,
+   "reach": 104,
+   "shares": 0,
+   "saved": 1,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 8594
+  },
   {
    "fecha": "2026-12-12T17:53:33+0000",
    "enlace": "https://www.instagram.com/reel/Dg24nArBKqQ/",
@@ -15,7 +28,7 @@
    "likes": 1,
    "comentarios": 0,
    "views": 138,
-   "reach": 115,
+   "reach": 116,
    "shares": 0,
    "saved": 1,
    "total_interactions": 2,
@@ -44,7 +57,7 @@
    "reach": 102,
    "shares": 0,
    "saved": 1,
-   "total_interactions": 2,
+   "total_interactions": 3,
    "ig_reels_avg_watch_time": 7664
   },
   {
