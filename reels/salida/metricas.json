@@ -1,13 +1,26 @@
 {
- "actualizado": "2026-12-14 15:41 UTC",
+ "actualizado": "2026-12-15 06:47 UTC",
  "cuenta": {
   "id": "17841434579287403",
   "followers_count": 3,
-  "media_count": 6,
+  "media_count": 7,
   "username": "networkexplicado"
  },
  "error_media": null,
  "reels": [
+  {
+   "fecha": "2026-12-14T17:53:11+0000",
+   "enlace": "https://www.instagram.com/reel/Dg8CKFxv1U9/",
+   "titulo": "¿Por qué existe el network marketing? Porque tú ya lo haces… sin saberlo. 🍿",
+   "likes": 1,
+   "comentarios": 0,
+   "views": 23,
+   "reach": 10,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 8058
+  },
   {
    "fecha": "2026-12-13T17:53:29+0000",
    "enlace": "https://www.instagram.com/reel/Dg5dZdmynWP/",
@@ -53,12 +66,12 @@
    "titulo": "¿Por qué abrir un bar es «valiente»… y probar el network es «ingenuo»? 🤔",
    "likes": 1,
    "comentarios": 0,
-   "views": 125,
-   "reach": 105,
+   "views": 128,
+   "reach": 106,
    "shares": 0,
    "saved": 1,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 7912
+   "ig_reels_avg_watch_time": 7854
   },
   {
    "fecha": "2026-12-10T17:53:20+0000",
