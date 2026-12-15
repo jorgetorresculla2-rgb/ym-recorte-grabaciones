@@ -55,3 +55,19 @@
 - Compartidos y guardados siguen casi a cero (cuenta con 3 seguidores).
 - Hoy: los 2 últimos fueron A, así que no repito tipo y toca el primer tema pendiente (B, «Por qué existe el network»). Para que el B no se hunda le pongo gancho de A: pregunta + contradicción en la MISMA primera frase («…porque tú ya lo haces sin saberlo»), 2.ª escena = tú recomendando una serie o un restaurante a tus amigos, frases más cortas para quedar en ~24–25 s, y «Envíaselo a quien te pregunta qué haces». Es el 7.º reel → sale como reel de prueba (solo a no seguidores).
 - 2026-12-14 · por-que-existe-network · tipo B · publicado https://www.instagram.com/reel/Dg8CKFxv1U9/ (guion con "prueba": true pero el workflow lo registró como reel_de_prueba: false)
+
+## Análisis 15/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| familia-no-apoya | A | 23,5 s | 134 | 120 | 6,2 s | 26 % | 1,7 |
+| riesgo-nadie-critica | A | 26,0 s | 128 | 106 | 7,9 s | 30 % | 0,9 |
+| que-es-network | B | 24,9 s | 51 | 42 | 6,0 s | 24 % | 2,4 |
+| tipos-networkers-1 | C | 22,9 s | 32 | 23 | 5,9 s | 26 % | 4,3 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| esta-saturado | A | 27,9 s | 123 | 104 | 8,6 s | 31 % | 1,0 |
+| por-que-existe-network (22 h, reel de prueba, aún crece) | B | 25,7 s | 23 | 10 | 8,1 s | 31 % | 0 |
+- 6 reels con 24 h: los 4 tipo A llegan a 104–120 personas; B y C a 23–42. Ya es un patrón claro → hoy elijo tema A (el último publicado fue B, así que no son 2 A seguidos).
+- Saturado se queda en 31 % con 24 h: confirma que retiene menos que pirámide (41 %). Lo que diferencia a pirámide: contradicción ENTERA en la 1.ª frase y 2.ª escena con una persona en un momento cotidiano.
+- Por qué existe (B, primer reel de prueba solo a no seguidores) retiene bien (31 %) pero lleva solo 10 de alcance en 22 h. Un solo dato y mezcla dos cosas (tipo B + formato prueba): no cambio la regla de prueba todavía, lo vigilo con el de hoy.
+- Compartidos y guardados siguen casi a cero (3 seguidores).
+- Hoy: «¿Y si sale mal?» (A), mismo molde que pirámide: las dos preguntas enfrentadas en la 1.ª frase, 2.ª escena = Luis el domingo por la noche con el móvil, frases cortas (~24 s) y «Envíaselo a ese amigo que lleva meses dudando» + GUÍA.
