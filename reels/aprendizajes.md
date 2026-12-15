@@ -71,3 +71,4 @@
 - Por qué existe (B, primer reel de prueba solo a no seguidores) retiene bien (31 %) pero lleva solo 10 de alcance en 22 h. Un solo dato y mezcla dos cosas (tipo B + formato prueba): no cambio la regla de prueba todavía, lo vigilo con el de hoy.
 - Compartidos y guardados siguen casi a cero (3 seguidores).
 - Hoy: «¿Y si sale mal?» (A), mismo molde que pirámide: las dos preguntas enfrentadas en la 1.ª frase, 2.ª escena = Luis el domingo por la noche con el móvil, frases cortas (~24 s) y «Envíaselo a ese amigo que lleva meses dudando» + GUÍA.
+- 2026-12-15 · y-si-sale-mal · tipo A · publicado https://www.instagram.com/reel/Dg-m_UyxcOu/ (guion con prueba:true, pero salida marca reel_de_prueba:false)
