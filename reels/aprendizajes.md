@@ -72,3 +72,19 @@
 - Compartidos y guardados siguen casi a cero (3 seguidores).
 - Hoy: «¿Y si sale mal?» (A), mismo molde que pirámide: las dos preguntas enfrentadas en la 1.ª frase, 2.ª escena = Luis el domingo por la noche con el móvil, frases cortas (~24 s) y «Envíaselo a ese amigo que lleva meses dudando» + GUÍA.
 - 2026-12-15 · y-si-sale-mal · tipo A · publicado https://www.instagram.com/reel/Dg-m_UyxcOu/ (guion con prueba:true, pero salida marca reel_de_prueba:false)
+
+## Análisis 16/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| familia-no-apoya | A | 23,5 s | 134 | 120 | 6,2 s | 26 % | 1,7 |
+| riesgo-nadie-critica | A | 26,0 s | 131 | 107 | 7,9 s | 30 % | 0,9 |
+| que-es-network | B | 24,9 s | 51 | 42 | 6,0 s | 24 % | 2,4 |
+| tipos-networkers-1 | C | 22,9 s | 32 | 23 | 5,9 s | 26 % | 4,3 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| esta-saturado | A | 27,9 s | 123 | 104 | 8,6 s | 31 % | 1,0 |
+| por-que-existe-network | B | 25,7 s | 24 | 11 | 7,6 s | 29 % | 0 |
+| y-si-sale-mal (22 h, aún crece) | A | 27,8 s | 125 | 108 | 6,9 s | 25 % | 0 |
+- 7 reels con 24 h: los A llegan a 104–120 personas; B y C a 11–42. Por qué existe (B) se queda en 11 de alcance con 24 h: confirma que el B se hunde aunque lleve gancho de A.
+- «¿Y si sale mal?» (aún <24 h) va bien de alcance pero retiene solo 25 %: dos preguntas abstractas en la portada y 27,8 s (salió más largo de lo previsto). Pirámide (41 %) sigue siendo el modelo: cita literal de lo que te dicen («Te dicen: X») + contradicción corta, y luego una mini-historia con tensión (cuñado → Ana hace otra cosa).
+- Comentarios «GUÍA» y compartidos siguen a cero en todos (3 seguidores): el cierre aún no arranca; no lo cambio (decisión de Jorge).
+- Hoy: tipo A (el último fue A pero el anterior B, así que no son 2 A seguidos) → «Eso no funciona», calcando pirámide: «Te dicen: eso no funciona. Y nunca lo han probado.», mini-historia amigo → Ana pregunta, frases más cortas y cierre más corto para quedar en ~22–24 s.

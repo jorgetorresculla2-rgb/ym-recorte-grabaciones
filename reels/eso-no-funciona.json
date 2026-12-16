@@ -1,0 +1,44 @@
+{
+ "slug": "eso-no-funciona",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "«Eso no funciona»… ¿lo probaste o te lo contaron? 🤔\n\nNo hace falta discutir. Pregunta, escucha sin enfadarte y deja que cada uno se informe y decida.\n\n📩 Envíaselo a quien siempre le dicen «eso no funciona».\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #mentalidad #redesdemercadeo #comunicacion",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["«ESO NO", "FUNCIONA»"],
+   "etiqueta": "¿LO PROBÓ O SE LO CONTARON?",
+   "personajes": [{"quien": "luis", "cara": "worried"}],
+   "voz": "Te dicen: eso no funciona. Y nunca lo han probado."
+  },
+  {
+   "fondo": "home",
+   "burbujas": true,
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}],
+   "destacar": ["clarísimo", "nadie"],
+   "voz": "Tu amigo lo tiene clarísimo. Pero no ha hablado con nadie que lo haga."
+  },
+  {
+   "fondo": "stage",
+   "preguntas": true,
+   "personajes": [{"quien": "ana", "cara": "smile"}],
+   "destacar": ["pregunta"],
+   "voz": "Ana no discute. Sonríe y pregunta: ¿lo probaste… o te lo contaron?"
+  },
+  {
+   "fondo": "night",
+   "personajes": [{"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["escucha", "decida"],
+   "voz": "Escucha sin enfadarte. Y que cada uno se informe y decida."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ENVÍASELO A QUIEN SE LO DICEN",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Envíaselo a quien siempre se lo dicen. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}

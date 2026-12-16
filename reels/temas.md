@@ -11,6 +11,6 @@
 - [x] (15/12) A · ¿Y si sale mal? La pregunta que nadie se hace al revés -> y-si-sale-mal
 - [ ] B · La diferencia entre vender y recomendar, en 1 minuto
 - [ ] C · El error de presentar sin preguntar primero
-- [ ] A · «Eso no funciona»… ¿lo intentaste o te lo contaron?
+- [x] (16/12) A · «Eso no funciona»… ¿lo intentaste o te lo contaron? -> eso-no-funciona
 - [ ] C · Tipos de networkers #3: el que quiere resultados en una semana
 - [ ] A · Lo que tu sponsor no te dice cuando te rindes
