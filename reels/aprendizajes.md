@@ -88,3 +88,4 @@
 - «¿Y si sale mal?» (aún <24 h) va bien de alcance pero retiene solo 25 %: dos preguntas abstractas en la portada y 27,8 s (salió más largo de lo previsto). Pirámide (41 %) sigue siendo el modelo: cita literal de lo que te dicen («Te dicen: X») + contradicción corta, y luego una mini-historia con tensión (cuñado → Ana hace otra cosa).
 - Comentarios «GUÍA» y compartidos siguen a cero en todos (3 seguidores): el cierre aún no arranca; no lo cambio (decisión de Jorge).
 - Hoy: tipo A (el último fue A pero el anterior B, así que no son 2 A seguidos) → «Eso no funciona», calcando pirámide: «Te dicen: eso no funciona. Y nunca lo han probado.», mini-historia amigo → Ana pregunta, frases más cortas y cierre más corto para quedar en ~22–24 s.
+- 16/12/2026 · eso-no-funciona · tipo A · publicado https://www.instagram.com/reel/DhBLwqzqVC4/ (ojo: guion con prueba:true pero salida dice reel_de_prueba:false)
