@@ -1,0 +1,45 @@
+{
+ "slug": "audio-cinco-minutos",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "Le mandas un audio de 5 minutos… y te contesta con un 👍.\n\nNo es que no le interese: es que no tiene cinco minutos ahora. Dos líneas y una pregunta abren más conversaciones que un audio eterno.\n\n🏷️ Etiqueta al rey (o la reina) de los audios, con cariño.\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #ventas #redesdemercadeo #comunicacion",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["UN AUDIO DE", "5 MINUTOS"],
+   "etiqueta": "EL ERROR QUE NADIE ESCUCHA",
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}],
+   "voz": "Le mandas un audio de cinco minutos. Y te contesta con un pulgar."
+  },
+  {
+   "fondo": "home",
+   "burbujas": true,
+   "contador": {"texto": "MINUTOS DE AUDIO", "de": 0, "a": 5},
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}],
+   "destacar": ["todo", "nunca"],
+   "voz": "Luis lo cuenta todo de golpe. Su amigo lo deja para luego… y luego nunca llega."
+  },
+  {
+   "fondo": "stage",
+   "preguntas": true,
+   "personajes": [{"quien": "ana", "cara": "smile", "movil": true}],
+   "destacar": ["dos", "pregunta"],
+   "voz": "Ana hace otra cosa: dos líneas y una pregunta. ¿Te lo cuento en un café?"
+  },
+  {
+   "fondo": "night",
+   "personajes": [{"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["respeta"],
+   "voz": "Si contesta, quedan. Si no, respeta su tiempo."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ETIQUETA AL DE LOS AUDIOS",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Etiqueta al rey de los audios. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}

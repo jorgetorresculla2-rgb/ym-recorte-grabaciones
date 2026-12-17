@@ -89,3 +89,19 @@
 - Comentarios «GUÍA» y compartidos siguen a cero en todos (3 seguidores): el cierre aún no arranca; no lo cambio (decisión de Jorge).
 - Hoy: tipo A (el último fue A pero el anterior B, así que no son 2 A seguidos) → «Eso no funciona», calcando pirámide: «Te dicen: eso no funciona. Y nunca lo han probado.», mini-historia amigo → Ana pregunta, frases más cortas y cierre más corto para quedar en ~22–24 s.
 - 16/12/2026 · eso-no-funciona · tipo A · publicado https://www.instagram.com/reel/DhBLwqzqVC4/ (ojo: guion con prueba:true pero salida dice reel_de_prueba:false)
+
+## Análisis 17/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| familia-no-apoya | A | 23,5 s | 134 | 120 | 6,2 s | 26 % | 1,7 |
+| riesgo-nadie-critica | A | 26,0 s | 133 | 109 | 7,8 s | 30 % | 0,9 |
+| que-es-network | B | 24,9 s | 51 | 42 | 6,0 s | 24 % | 2,4 |
+| tipos-networkers-1 | C | 22,9 s | 32 | 23 | 5,9 s | 26 % | 4,3 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| esta-saturado | A | 27,9 s | 124 | 104 | 8,5 s | 31 % | 1,0 |
+| por-que-existe-network | B | 25,7 s | 25 | 12 | 7,1 s | 28 % | 0 |
+| y-si-sale-mal | A | 27,8 s | 126 | 109 | 6,8 s | 24 % | 0 |
+| eso-no-funciona (22 h, aún crece) | A | 22,7 s | 7 | 3 | 15,1 s | 67 % | 0 |
+- 8 reels con 24 h: los A siguen en 104–120 de alcance; B y C en 12–42. «¿Y si sale mal?» cierra con 24 %: dos preguntas abstractas + 27,8 s retienen peor. Pirámide (cita literal + mini-historia, 41 %) sigue siendo el modelo.
+- Alarma: «Eso no funciona» solo llega a 3 personas en 22 h (los A suelen tener ~100 el primer día). Su 67 % visto sobre 3 personas no vale como dato. Es el 3.er reel con "prueba": true; los otros dos dieron 12 y 109 de alcance → no está claro si es el modo prueba o un frenazo de Instagram. Lo vigilo mañana; no cambio la regla de prueba (decisión de Jorge) por un dato.
+- Hoy: los 2 últimos fueron A → no repito tipo y toca el primer tema pendiente (C, «audio de 5 minutos»). Le pongo el molde de pirámide: situación + contradicción entera en la 1.ª frase («Le mandas un audio de cinco minutos. Y te contesta con un pulgar.»), 2.ª escena = Luis y su amigo que «lo deja para luego», frases cortas (~22–24 s) y cierre de tipo C «Etiqueta al rey de los audios» + GUÍA.
