@@ -106,3 +106,23 @@
 - Alarma: «Eso no funciona» solo llega a 3 personas en 22 h (los A suelen tener ~100 el primer día). Su 67 % visto sobre 3 personas no vale como dato. Es el 3.er reel con "prueba": true; los otros dos dieron 12 y 109 de alcance → no está claro si es el modo prueba o un frenazo de Instagram. Lo vigilo mañana; no cambio la regla de prueba (decisión de Jorge) por un dato.
 - Hoy: los 2 últimos fueron A → no repito tipo y toca el primer tema pendiente (C, «audio de 5 minutos»). Le pongo el molde de pirámide: situación + contradicción entera en la 1.ª frase («Le mandas un audio de cinco minutos. Y te contesta con un pulgar.»), 2.ª escena = Luis y su amigo que «lo deja para luego», frases cortas (~22–24 s) y cierre de tipo C «Etiqueta al rey de los audios» + GUÍA.
 - 2026-12-17 · audio-cinco-minutos · tipo C · publicado https://www.instagram.com/reel/DhDwi8zNfRu/ (guion con "prueba": true pero salida marca "reel_de_prueba": false: revisar)
+
+
+## Análisis 18/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| familia-no-apoya | A | 23,5 s | 134 | 120 | 6,2 s | 26 % | 1,7 |
+| riesgo-nadie-critica | A | 26,0 s | 136 | 110 | 7,8 s | 30 % | 0,9 |
+| que-es-network | B | 24,9 s | 51 | 42 | 6,0 s | 24 % | 2,4 |
+| tipos-networkers-1 | C | 22,9 s | 32 | 23 | 5,9 s | 26 % | 4,3 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| esta-saturado | A | 27,9 s | 124 | 104 | 8,5 s | 31 % | 1,0 |
+| por-que-existe-network | B | 25,7 s | 25 | 12 | 7,1 s | 28 % | 0 |
+| y-si-sale-mal | A | 27,8 s | 126 | 109 | 6,8 s | 24 % | 0 |
+| eso-no-funciona | A | 22,7 s | 7 | 3 | 15,1 s | 67 % | 0 |
+| audio-cinco-minutos (22 h, aún crece) | C | 22,8 s | 166 | 151 | 8,2 s | 36 % | 0 |
+- 9 reels con 24 h: 5 de los 6 tipo A llegan a 104–120 personas; B y C a 12–42. «Eso no funciona» se queda en 3 de alcance: caso aislado, su 67 % no vale como dato.
+- CORRECCIÓN sobre los reels de prueba: los registros del workflow muestran que Instagram rechazó el modo prueba en los 4 que lo pedían (14, 15, 16 y 17/12; error 10, subcódigo 2207081, «no permission») y los publicó NORMALES. Por eso la salida dice reel_de_prueba: false. El modo prueba no explica ningún alcance bajo, ni el de «Por qué existe» ni el de «Eso no funciona».
+- «Audio de 5 minutos» (C, aún <24 h) ya es el de más alcance (151) y retiene 36 %: gancho = escena reconocible + chasco en la 1.ª frase. Si aguanta mañana, el tipo C no está descartado: pesaría más el gancho que el tipo.
+- Compartidos, guardados y comentarios siguen casi a cero (3 seguidores).
+- Hoy: tipo A (los 2 últimos fueron C y A) → «Lo que tu sponsor no te dice cuando te rindes». Gancho: cita literal «lo dejo» + algo oculto en la 1.ª frase (se resuelve en la 3.ª escena, para pasar de los 6–8 s), 2.ª escena = Luis un martes por la noche con el mensaje, y envío a una persona concreta («quien hoy quiera tirar la toalla»).

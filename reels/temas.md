@@ -13,4 +13,4 @@
 - [ ] C · El error de presentar sin preguntar primero
 - [x] (16/12) A · «Eso no funciona»… ¿lo intentaste o te lo contaron? -> eso-no-funciona
 - [ ] C · Tipos de networkers #3: el que quiere resultados en una semana
-- [ ] A · Lo que tu sponsor no te dice cuando te rindes
+- [x] (18/12) A · Lo que tu sponsor no te dice cuando te rindes -> cuando-te-rindes

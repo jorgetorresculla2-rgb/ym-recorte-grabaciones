@@ -1,0 +1,45 @@
+{
+ "slug": "cuando-te-rindes",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "Le dices a tu sponsor «lo dejo»… y hay algo que no te dice. 🤫\n\nQue quizá también escribió ese mensaje algún día. Antes de decidir, hazte una pregunta: ¿quieres dejarlo o estás cansado? Las dos respuestas valen, y la decisión es tuya.\n\n📩 Envíaselo a quien hoy quiera tirar la toalla.\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #mentalidad #redesdemercadeo #liderazgo",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["LE DICES:", "«LO DEJO»"],
+   "etiqueta": "LO QUE TU SPONSOR NO TE DICE",
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}],
+   "voz": "Le dices a tu sponsor: lo dejo. Y hay algo que no te dice."
+  },
+  {
+   "fondo": "home",
+   "burbujas": true,
+   "contador": {"texto": "«NO» ESTA SEMANA", "de": 0, "a": 3},
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}],
+   "destacar": ["tercer", "envía"],
+   "voz": "Martes por la noche. Tercer «no» de la semana. Luis escribe el mensaje, lo borra… y lo envía."
+  },
+  {
+   "fondo": "stage",
+   "personajes": [{"quien": "ana", "cara": "smile", "movil": true}],
+   "destacar": ["también"],
+   "voz": "Ana, su sponsor, se lo confiesa: yo también escribí ese mensaje."
+  },
+  {
+   "fondo": "night",
+   "preguntas": true,
+   "personajes": [{"quien": "ana", "cara": "neutral"}],
+   "destacar": ["cansado", "respeta"],
+   "voz": "No le insiste. Le pregunta: ¿quieres dejarlo… o estás cansado? Y respeta lo que decida."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ENVÍASELO A QUIEN LO PIENSA",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Envíaselo a quien hoy quiera tirar la toalla. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}
