@@ -126,3 +126,5 @@
 - «Audio de 5 minutos» (C, aún <24 h) ya es el de más alcance (151) y retiene 36 %: gancho = escena reconocible + chasco en la 1.ª frase. Si aguanta mañana, el tipo C no está descartado: pesaría más el gancho que el tipo.
 - Compartidos, guardados y comentarios siguen casi a cero (3 seguidores).
 - Hoy: tipo A (los 2 últimos fueron C y A) → «Lo que tu sponsor no te dice cuando te rindes». Gancho: cita literal «lo dejo» + algo oculto en la 1.ª frase (se resuelve en la 3.ª escena, para pasar de los 6–8 s), 2.ª escena = Luis un martes por la noche con el mensaje, y envío a una persona concreta («quien hoy quiera tirar la toalla»).
+
+- 2026-12-18 · cuando-te-rindes · tipo A · publicado https://www.instagram.com/reel/DhGVYhTqPrC/ (normal: guion con "prueba": true, salida marca reel_de_prueba: false)
