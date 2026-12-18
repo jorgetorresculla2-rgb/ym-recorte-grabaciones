@@ -14,24 +14,23 @@
   },
   {
    "fondo": "home",
-   "burbujas": true,
    "contador": {"texto": "«NO» ESTA SEMANA", "de": 0, "a": 3},
    "personajes": [{"quien": "luis", "cara": "worried", "movil": true}],
-   "destacar": ["tercer", "envía"],
-   "voz": "Martes por la noche. Tercer «no» de la semana. Luis escribe el mensaje, lo borra… y lo envía."
+   "destacar": ["borra", "envía"],
+   "voz": "Martes por la noche. Luis escribe el mensaje, lo borra… y lo envía."
   },
   {
    "fondo": "stage",
    "personajes": [{"quien": "ana", "cara": "smile", "movil": true}],
    "destacar": ["también"],
-   "voz": "Ana, su sponsor, se lo confiesa: yo también escribí ese mensaje."
+   "voz": "Ana, su sponsor, lo confiesa: yo también lo escribí."
   },
   {
    "fondo": "night",
    "preguntas": true,
    "personajes": [{"quien": "ana", "cara": "neutral"}],
    "destacar": ["cansado", "respeta"],
-   "voz": "No le insiste. Le pregunta: ¿quieres dejarlo… o estás cansado? Y respeta lo que decida."
+   "voz": "Y le pregunta: ¿quieres dejarlo… o estás cansado? Luego respeta lo que decida."
   },
   {
    "tipo": "cta",
