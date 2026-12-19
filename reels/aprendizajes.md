@@ -147,3 +147,4 @@
 - «Cuando te rindes» (<24 h) va flojo: 20 de alcance y 19 % visto. Posible motivo, sin confirmar: «hay algo que no te dice» esconde el chasco en vez de enseñarlo.
 - Compartidos, guardados y comentarios siguen casi a cero (3 seguidores).
 - Hoy: ya no quedan temas A en temas.md → toca el primero pendiente (C, «el que no hace seguimiento»). Cambio: no abro con «Tipos de networkers» (el #1 llegó a 23), sino con cita literal + chasco («Te dicen: me lo pienso. Y tú no vuelves a escribir nunca.»), 2.ª escena = Luis borrando el «hola», ~23 s y «Etiqueta a quien tiene un mensaje pendiente».
+- 2026-12-19 · me-lo-pienso · tipo C · publicado https://www.instagram.com/reel/DhI7HfSh8ef/ (normal: guion con "prueba": true, salida marca reel_de_prueba: false)
