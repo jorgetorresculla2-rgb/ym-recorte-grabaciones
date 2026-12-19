@@ -7,7 +7,7 @@
 - [x] (14/12) B · Por qué existe el network marketing: la tienda que no gasta en anuncios -> por-que-existe-network
 - [x] (17/12) C · El error de mandar un audio de 5 minutos a un prospecto -> audio-cinco-minutos
 - [x] (13/12) A · «Está saturado»: lo que nadie te cuenta -> esta-saturado
-- [ ] C · Tipos de networkers #2: el que no hace seguimiento
+- [x] (19/12) C · Tipos de networkers #2: el que no hace seguimiento -> me-lo-pienso
 - [x] (15/12) A · ¿Y si sale mal? La pregunta que nadie se hace al revés -> y-si-sale-mal
 - [ ] B · La diferencia entre vender y recomendar, en 1 minuto
 - [ ] C · El error de presentar sin preguntar primero

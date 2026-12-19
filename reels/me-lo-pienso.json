@@ -1,0 +1,45 @@
+{
+ "slug": "me-lo-pienso",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "Te dicen «me lo pienso»… y tú no vuelves a escribir nunca. 👀\n\nTipos de networkers #2: el que no hace seguimiento. Muchas veces no es un «no»: es que nadie volvió a preguntar. Acuerda el día antes de despedirte, escribe ese día y, si es un no, respétalo.\n\n🏷️ Etiqueta a quien tiene un mensaje pendiente (con cariño).\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #ventas #redesdemercadeo #seguimiento",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["TE DICEN:", "«ME LO PIENSO»"],
+   "etiqueta": "#2 · EL QUE NO HACE SEGUIMIENTO",
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}],
+   "voz": "Te dicen: me lo pienso. Y tú no vuelves a escribir nunca."
+  },
+  {
+   "fondo": "home",
+   "calendario": {"texto": "SEMANA", "de": 1, "a": 3},
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}],
+   "destacar": ["borra", "pesado"],
+   "voz": "Luis abre el chat, escribe «hola»… y lo borra. No quiere parecer pesado."
+  },
+  {
+   "fondo": "stage",
+   "preguntas": true,
+   "personajes": [{"quien": "ana", "cara": "smile", "movil": true}],
+   "destacar": ["antes", "jueves"],
+   "voz": "Ana lo arregla antes de despedirse: ¿te parece si te escribo el jueves?"
+  },
+  {
+   "fondo": "night",
+   "burbujas": true,
+   "personajes": [{"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["jueves", "respeta"],
+   "voz": "Y el jueves escribe. Si es un no, lo respeta y da las gracias."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ETIQUETA AL DEL CHAT PENDIENTE",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Etiqueta a quien tiene un mensaje pendiente. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}
