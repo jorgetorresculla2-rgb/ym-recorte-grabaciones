@@ -142,8 +142,8 @@
 | y-si-sale-mal | A | 27,8 s | 126 | 109 | 6,8 s | 24 % | 0 |
 | eso-no-funciona | A | 22,7 s | 7 | 3 | 15,1 s | 67 % | 0 |
 | audio-cinco-minutos | C | 22,8 s | 166 | 151 | 8,2 s | 36 % | 0 |
-| cuando-te-rindes (22 h, aún crece) | A | 23,8 s | 27 | 20 | 4,7 s | 20 % | 0 |
+| cuando-te-rindes (22 h, aún crece) | A | 24,6 s | 27 | 20 | 4,7 s | 19 % | 0 |
 - 10 reels con 24 h: «Audio de 5 minutos» (C) aguanta como el de más alcance (151) y el 2.º que mejor retiene con alcance suficiente (36 %, tras pirámide 41 %). Los dos comparten gancho: frase o escena que el networker ya ha vivido + chasco ENTERO en la 1.ª frase. Parece pesar más el gancho que el tipo, pero en C solo hay 2 datos (23 y 151).
-- «Cuando te rindes» (<24 h) va flojo: 20 de alcance y 20 % visto. Posible motivo, sin confirmar: «hay algo que no te dice» esconde el chasco en vez de enseñarlo.
+- «Cuando te rindes» (<24 h) va flojo: 20 de alcance y 19 % visto. Posible motivo, sin confirmar: «hay algo que no te dice» esconde el chasco en vez de enseñarlo.
 - Compartidos, guardados y comentarios siguen casi a cero (3 seguidores).
 - Hoy: ya no quedan temas A en temas.md → toca el primero pendiente (C, «el que no hace seguimiento»). Cambio: no abro con «Tipos de networkers» (el #1 llegó a 23), sino con cita literal + chasco («Te dicen: me lo pienso. Y tú no vuelves a escribir nunca.»), 2.ª escena = Luis borrando el «hola», ~23 s y «Etiqueta a quien tiene un mensaje pendiente».
