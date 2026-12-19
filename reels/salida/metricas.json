@@ -1,13 +1,26 @@
 {
- "actualizado": "2026-12-18 15:42 UTC",
+ "actualizado": "2026-12-19 05:43 UTC",
  "cuenta": {
   "id": "17841434579287403",
   "followers_count": 3,
-  "media_count": 10,
+  "media_count": 11,
   "username": "networkexplicado"
  },
  "error_media": null,
  "reels": [
+  {
+   "fecha": "2026-12-18T17:53:34+0000",
+   "enlace": "https://www.instagram.com/reel/DhGVYhTqPrC/",
+   "titulo": "Le dices a tu sponsor «lo dejo»… y hay algo que no te dice. 🤫",
+   "likes": 0,
+   "comentarios": 0,
+   "views": 24,
+   "reach": 17,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4838
+  },
   {
    "fecha": "2026-12-17T17:53:13+0000",
    "enlace": "https://www.instagram.com/reel/DhDwi8zNfRu/",
