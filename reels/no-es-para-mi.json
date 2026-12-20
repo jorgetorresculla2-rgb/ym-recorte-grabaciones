@@ -1,0 +1,45 @@
+{
+ "slug": "no-es-para-mi",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "Se lo explicas todo… y te contesta: «no es para mí». 😶\n\nEl error no es lo que cuentas: es contarlo antes de preguntar. Primero interésate por la otra persona y escucha. Si encaja, se lo cuentas. Si no, habéis pasado un buen rato.\n\n🏷️ Etiqueta a quien presenta antes de saludar (con cariño).\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #ventas #redesdemercadeo #escuchaactiva",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["«NO ES", "PARA MÍ»"],
+   "etiqueta": "NO LE PREGUNTASTE NADA ANTES",
+   "personajes": [{"quien": "luis", "cara": "worried"}],
+   "voz": "Se lo explicas todo. Y te contesta: no es para mí."
+  },
+  {
+   "fondo": "home",
+   "burbujas": true,
+   "contador": {"texto": "MINUTOS HABLANDO", "de": 0, "a": 20},
+   "personajes": [{"quien": "luis", "cara": "smile"}],
+   "destacar": ["veinte", "reloj"],
+   "voz": "Luis queda con una amiga. Habla veinte minutos seguidos… y ella mira el reloj."
+  },
+  {
+   "fondo": "stage",
+   "preguntas": true,
+   "personajes": [{"quien": "ana", "cara": "smile"}],
+   "destacar": ["revés", "cambiar"],
+   "voz": "Ana empieza al revés: ¿cómo te va? ¿Qué te gustaría cambiar?"
+  },
+  {
+   "fondo": "night",
+   "personajes": [{"quien": "ana", "cara": "neutral"}],
+   "destacar": ["escucha", "café"],
+   "voz": "Y escucha. Si encaja, se lo cuenta. Si no, disfrutan del café."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ETIQUETA AL QUE NO PREGUNTA",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Etiqueta a quien presenta antes de saludar. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}

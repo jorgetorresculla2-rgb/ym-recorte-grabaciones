@@ -148,3 +148,17 @@
 - Compartidos, guardados y comentarios siguen casi a cero (3 seguidores).
 - Hoy: ya no quedan temas A en temas.md → toca el primero pendiente (C, «el que no hace seguimiento»). Cambio: no abro con «Tipos de networkers» (el #1 llegó a 23), sino con cita literal + chasco («Te dicen: me lo pienso. Y tú no vuelves a escribir nunca.»), 2.ª escena = Luis borrando el «hola», ~23 s y «Etiqueta a quien tiene un mensaje pendiente».
 - 2026-12-19 · me-lo-pienso · tipo C · publicado https://www.instagram.com/reel/DhI7HfSh8ef/ (normal: guion con "prueba": true, salida marca reel_de_prueba: false)
+
+## Análisis 20/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| audio-cinco-minutos | C | 22,8 s | 167 | 152 | 8,2 s | 36 % | 0 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| cuando-te-rindes | A | 24,6 s | 28 | 21 | 5,3 s | 22 % | 0 |
+| me-lo-pienso (22 h, aún crece) | C | 23,7 s | 119 | 109 | 5,7 s | 24 % | 0 |
+- Los otros 8 reels siguen igual que ayer (±1). 11 reels con 24 h: alcance mediano de los 7 tipo A, 109; C, 23 y 152 (solo 2 datos); B, 12 y 42, los más flojos.
+- «Cuando te rindes» cierra en 21 de alcance y 22 % visto: es el segundo A que no arranca (con «Eso no funciona», 3). El tipo A no garantiza alcance.
+- «Me lo pienso» (<24 h) alcanza bien pero retiene 24 % con el mismo tipo de gancho. Diferencia con pirámide (41 %) y audio (36 %): allí la 2.ª escena tiene a OTRA persona que reacciona (cuñado, amigo); en «me lo pienso» Luis está solo con el móvil. Es una hipótesis: la pruebo hoy.
+- Compartidos, guardados y comentarios siguen casi a cero (3 seguidores).
+- Hoy: no quedan temas A y B es lo más flojo → primer C pendiente («presentar sin preguntar»). Cambio: 2.ª escena con otra persona que reacciona (la amiga mira el reloj), portada con cita literal, frases más cortas (objetivo ~21–22 s) y «Etiqueta a quien presenta antes de saludar».
+- Aviso: en temas.md solo quedan 2 temas (1 B y 1 C) y ninguno A.
