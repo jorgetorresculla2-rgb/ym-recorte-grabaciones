@@ -162,3 +162,4 @@
 - Compartidos, guardados y comentarios siguen casi a cero (3 seguidores).
 - Hoy: no quedan temas A y B es lo más flojo → primer C pendiente («presentar sin preguntar»). Cambio: 2.ª escena con otra persona que reacciona (la amiga mira el reloj), portada con cita literal, frases más cortas (objetivo ~21–22 s; salió en 23,9 s) y «Etiqueta a quien presenta antes de saludar».
 - Aviso: en temas.md solo quedan 2 temas (1 B y 1 C) y ninguno A.
+- 2026-12-20 · no-es-para-mi · tipo C · publicado https://www.instagram.com/reel/DhLe9gIACB2/ (guion con "prueba": true, salida marca reel_de_prueba: false)
