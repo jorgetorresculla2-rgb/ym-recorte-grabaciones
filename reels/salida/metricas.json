@@ -1,25 +1,38 @@
 {
- "actualizado": "2026-12-19 15:42 UTC",
+ "actualizado": "2026-12-20 05:43 UTC",
  "cuenta": {
   "id": "17841434579287403",
   "followers_count": 3,
-  "media_count": 11,
+  "media_count": 12,
   "username": "networkexplicado"
  },
  "error_media": null,
  "reels": [
+  {
+   "fecha": "2026-12-19T18:01:47+0000",
+   "enlace": "https://www.instagram.com/reel/DhI7HfSh8ef/",
+   "titulo": "Te dicen «me lo pienso»… y tú no vuelves a escribir nunca. 👀",
+   "likes": 0,
+   "comentarios": 0,
+   "views": 119,
+   "reach": 109,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5678
+  },
   {
    "fecha": "2026-12-18T17:53:34+0000",
    "enlace": "https://www.instagram.com/reel/DhGVYhTqPrC/",
    "titulo": "Le dices a tu sponsor «lo dejo»… y hay algo que no te dice. 🤫",
    "likes": 0,
    "comentarios": 0,
-   "views": 27,
-   "reach": 20,
+   "views": 28,
+   "reach": 21,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4655
+   "ig_reels_avg_watch_time": 5350
   },
   {
    "fecha": "2026-12-17T17:53:13+0000",
@@ -27,12 +40,12 @@
    "titulo": "Le mandas un audio de 5 minutos… y te contesta con un 👍.",
    "likes": 1,
    "comentarios": 0,
-   "views": 166,
-   "reach": 151,
+   "views": 167,
+   "reach": 152,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 8241
+   "ig_reels_avg_watch_time": 8193
   },
   {
    "fecha": "2026-12-16T17:53:20+0000",
