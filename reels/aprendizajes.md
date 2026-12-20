@@ -160,5 +160,5 @@
 - «Cuando te rindes» cierra en 21 de alcance y 22 % visto: es el segundo A que no arranca (con «Eso no funciona», 3). El tipo A no garantiza alcance.
 - «Me lo pienso» (<24 h) alcanza bien pero retiene 24 % con el mismo tipo de gancho. Diferencia con pirámide (41 %) y audio (36 %): allí la 2.ª escena tiene a OTRA persona que reacciona (cuñado, amigo); en «me lo pienso» Luis está solo con el móvil. Es una hipótesis: la pruebo hoy.
 - Compartidos, guardados y comentarios siguen casi a cero (3 seguidores).
-- Hoy: no quedan temas A y B es lo más flojo → primer C pendiente («presentar sin preguntar»). Cambio: 2.ª escena con otra persona que reacciona (la amiga mira el reloj), portada con cita literal, frases más cortas (objetivo ~21–22 s) y «Etiqueta a quien presenta antes de saludar».
+- Hoy: no quedan temas A y B es lo más flojo → primer C pendiente («presentar sin preguntar»). Cambio: 2.ª escena con otra persona que reacciona (la amiga mira el reloj), portada con cita literal, frases más cortas (objetivo ~21–22 s; salió en 23,9 s) y «Etiqueta a quien presenta antes de saludar».
 - Aviso: en temas.md solo quedan 2 temas (1 B y 1 C) y ninguno A.
