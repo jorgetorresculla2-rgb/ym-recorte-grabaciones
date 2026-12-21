@@ -163,3 +163,16 @@
 - Hoy: no quedan temas A y B es lo más flojo → primer C pendiente («presentar sin preguntar»). Cambio: 2.ª escena con otra persona que reacciona (la amiga mira el reloj), portada con cita literal, frases más cortas (objetivo ~21–22 s; salió en 23,9 s) y «Etiqueta a quien presenta antes de saludar».
 - Aviso: en temas.md solo quedan 2 temas (1 B y 1 C) y ninguno A.
 - 2026-12-20 · no-es-para-mi · tipo C · publicado https://www.instagram.com/reel/DhLe9gIACB2/ (guion con "prueba": true, salida marca reel_de_prueba: false)
+
+## Análisis 21/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| audio-cinco-minutos | C | 22,8 s | 167 | 152 | 8,2 s | 36 % | 0 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| me-lo-pienso | C | 23,7 s | 119 | 109 | 5,7 s | 24 % | 0 |
+| no-es-para-mi (22 h, aún crece) | C | 23,6 s | 116 | 102 | 7,5 s | 32 % | 0 |
+- Los otros 9 reels no cambian. 12 reels con 24 h: A mediana 109 de alcance (7 reels, 2 se hundieron); C ya tiene 3 datos (23, 109, 152) y el 4.º va en 102; B solo 12 y 42.
+- La hipótesis de ayer apunta bien (sin confirmar, 1 dato): con OTRA persona que reacciona en la 2.ª escena (la amiga mira el reloj), «No es para mí» retiene 32 % frente al 24 % de «Me lo pienso» (Luis solo), con el mismo tipo de gancho.
+- Compartidos, guardados y comentarios siguen a cero (3 seguidores).
+- Hoy: los 2 últimos fueron C → no repito C; no quedan A → toca el B pendiente («vender y recomendar»). Para que no se hunda como los otros B, no lo planteo como explicación sino como objeción con cita literal + chasco en la 1.ª frase («Dices: yo no sirvo para vender. Y ayer tres amigos empezaron tu serie…»), 2.ª escena con otra persona que reacciona (el amigo que reserva), objetivo ~22 s y «Envíaselo a quien dice que no sirve para vender».
+- Aviso: en temas.md solo queda 1 tema (C, «resultados en una semana»). Hacen falta temas nuevos, mejor tipo A/C con cita literal.

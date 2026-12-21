@@ -1,0 +1,44 @@
+{
+ "slug": "no-sirvo-para-vender",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "«Yo no sirvo para vender»… y llevas toda la vida recomendando. 🤷\n\nVender es empujar. Recomendar es contar lo que te gusta y dejar que el otro decida. En el network marketing se trata de lo segundo: contar lo que vives, preguntar y respetar la respuesta.\n\n📤 Envíaselo a quien dice que no sirve para vender.\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #ventas #redesdemercadeo #mentalidad",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["«YO NO SIRVO", "PARA VENDER»"],
+   "etiqueta": "Y RECOMIENDAS CADA SEMANA",
+   "personajes": [{"quien": "luis", "cara": "worried"}],
+   "voz": "Dices: yo no sirvo para vender. Y ayer tres amigos empezaron tu serie… porque se la recomendaste."
+  },
+  {
+   "fondo": "home",
+   "burbujas": true,
+   "personajes": [{"quien": "luis", "cara": "smile", "movil": true}],
+   "destacar": ["restaurante", "reserva"],
+   "voz": "Luis le habla a un amigo de un restaurante. Esa misma noche, el amigo reserva."
+  },
+  {
+   "fondo": "stage",
+   "preguntas": true,
+   "personajes": [{"quien": "ana", "cara": "smile"}],
+   "destacar": ["empujar", "decida"],
+   "voz": "Vender es empujar. Recomendar es contar lo que te gusta… y dejar que el otro decida."
+  },
+  {
+   "fondo": "night",
+   "personajes": [{"quien": "ana", "cara": "neutral"}],
+   "destacar": ["pregunta", "respeta"],
+   "voz": "Ana cuenta lo que vive, pregunta y respeta la respuesta."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ENVÍASELO A QUIEN «NO VENDE»",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Envíaselo a quien dice que no sirve para vender. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}
