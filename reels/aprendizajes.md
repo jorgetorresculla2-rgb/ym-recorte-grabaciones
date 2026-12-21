@@ -176,3 +176,4 @@
 - Compartidos, guardados y comentarios siguen a cero (3 seguidores).
 - Hoy: los 2 últimos fueron C → no repito C; no quedan A → toca el B pendiente («vender y recomendar»). Para que no se hunda como los otros B, no lo planteo como explicación sino como objeción con cita literal + chasco en la 1.ª frase («Dices: yo no sirvo para vender. Y ayer tres amigos empezaron tu serie…»), 2.ª escena con otra persona que reacciona (el amigo que reserva), objetivo ~22 s (salió en 26,6 s: la 1.ª frase es larga; vigilar el % visto) y «Envíaselo a quien dice que no sirve para vender».
 - Aviso: en temas.md solo queda 1 tema (C, «resultados en una semana»). Hacen falta temas nuevos, mejor tipo A/C con cita literal.
+- 2026-12-21 · no-sirvo-para-vender · tipo B · publicado https://www.instagram.com/reel/DhODwlWIGIb/ (guion con "prueba": true, salida marca reel_de_prueba: false)
