@@ -1,25 +1,38 @@
 {
- "actualizado": "2026-12-21 15:42 UTC",
+ "actualizado": "2026-12-22 05:55 UTC",
  "cuenta": {
   "id": "17841434579287403",
   "followers_count": 3,
-  "media_count": 13,
+  "media_count": 14,
   "username": "networkexplicado"
  },
  "error_media": null,
  "reels": [
+  {
+   "fecha": "2026-12-21T17:53:33+0000",
+   "enlace": "https://www.instagram.com/reel/DhODwlWIGIb/",
+   "titulo": "«Yo no sirvo para vender»… y llevas toda la vida recomendando. 🤷",
+   "likes": 2,
+   "comentarios": 0,
+   "views": 137,
+   "reach": 108,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 8568
+  },
   {
    "fecha": "2026-12-20T17:53:30+0000",
    "enlace": "https://www.instagram.com/reel/DhLe9gIACB2/",
    "titulo": "Se lo explicas todo… y te contesta: «no es para mí». 😶",
    "likes": 1,
    "comentarios": 0,
-   "views": 116,
-   "reach": 102,
+   "views": 117,
+   "reach": 103,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 7455
+   "ig_reels_avg_watch_time": 7464
   },
   {
    "fecha": "2026-12-19T18:01:47+0000",
