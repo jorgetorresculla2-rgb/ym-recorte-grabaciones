@@ -191,3 +191,4 @@
 - Compartidos, guardados y comentarios siguen a cero (3 seguidores).
 - Hoy: último tema pendiente (C, «resultados en una semana»; los 2 últimos fueron C y B). Mismo molde: cita literal + chasco en la 1.ª frase («Ya llevo una semana. Y no ha hablado con nadie»), 2.ª escena con otra persona que reacciona (la hermana pregunta «¿con cuántas personas has hablado?»), frases más cortas (objetivo ~21 s) y «Etiqueta al impaciente del grupo».
 - Aviso: temas.md se queda SIN temas. Mañana hace falta lista nueva (mejor objeciones con cita literal, tipo A/C).
+- 22/12/2026 · resultados-en-una-semana · tipo C · publicado https://www.instagram.com/reel/DhQojtSBvEs/ (guion con "prueba": true pero el workflow lo registró como reel_de_prueba: false).
