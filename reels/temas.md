@@ -12,5 +12,5 @@
 - [x] (21/12) B · La diferencia entre vender y recomendar, en 1 minuto -> no-sirvo-para-vender
 - [x] (20/12) C · El error de presentar sin preguntar primero -> no-es-para-mi
 - [x] (16/12) A · «Eso no funciona»… ¿lo intentaste o te lo contaron? -> eso-no-funciona
-- [ ] C · Tipos de networkers #3: el que quiere resultados en una semana
+- [x] (22/12) C · Tipos de networkers #3: el que quiere resultados en una semana -> resultados-en-una-semana
 - [x] (18/12) A · Lo que tu sponsor no te dice cuando te rindes -> cuando-te-rindes

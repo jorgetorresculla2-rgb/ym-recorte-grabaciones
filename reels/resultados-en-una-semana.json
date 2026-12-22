@@ -1,0 +1,90 @@
+{
+ "slug": "resultados-en-una-semana",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "«Ya llevo una semana»… y todavía no ha hablado con nadie. 🙃\n\nLa impaciencia mira el calendario. La constancia mira lo que haces cada día: una conversación, una pregunta, un seguimiento. Eso sí depende de ti.\n\n🏷️ Etiqueta al impaciente del grupo (con cariño).\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #mentalidad #redesdemercadeo #constancia",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": [
+    "«YA LLEVO",
+    "UNA SEMANA»"
+   ],
+   "etiqueta": "Y NO HA HABLADO CON NADIE",
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "worried"
+    }
+   ],
+   "voz": "Dice: ya llevo una semana. Y todavía no ha hablado con nadie."
+  },
+  {
+   "fondo": "home",
+   "calendario": {
+    "texto": "DÍA",
+    "de": 1,
+    "a": 7
+   },
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "worried",
+     "movil": true
+    }
+   ],
+   "destacar": [
+    "cuántas",
+    "Silencio"
+   ],
+   "voz": "En la cena, su hermana le pregunta: ¿con cuántas personas has hablado? Silencio."
+  },
+  {
+   "fondo": "stage",
+   "burbujas": true,
+   "personajes": [
+    {
+     "quien": "ana",
+     "cara": "smile"
+    }
+   ],
+   "destacar": [
+    "calendario",
+    "conversación"
+   ],
+   "voz": "Ana no mira el calendario. Mira lo que hace: una conversación al día."
+  },
+  {
+   "fondo": "night",
+   "personajes": [
+    {
+     "quien": "ana",
+     "cara": "neutral"
+    }
+   ],
+   "destacar": [
+    "constancia"
+   ],
+   "voz": "Porque la constancia sí depende de ti."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ETIQUETA AL IMPACIENTE",
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "smile"
+    },
+    {
+     "quien": "ana",
+     "cara": "smile",
+     "movil": true
+    }
+   ],
+   "voz": "Etiqueta al impaciente del grupo. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}

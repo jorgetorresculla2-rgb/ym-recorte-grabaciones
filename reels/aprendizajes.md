@@ -177,3 +177,17 @@
 - Hoy: los 2 últimos fueron C → no repito C; no quedan A → toca el B pendiente («vender y recomendar»). Para que no se hunda como los otros B, no lo planteo como explicación sino como objeción con cita literal + chasco en la 1.ª frase («Dices: yo no sirvo para vender. Y ayer tres amigos empezaron tu serie…»), 2.ª escena con otra persona que reacciona (el amigo que reserva), objetivo ~22 s (salió en 26,6 s: la 1.ª frase es larga; vigilar el % visto) y «Envíaselo a quien dice que no sirve para vender».
 - Aviso: en temas.md solo queda 1 tema (C, «resultados en una semana»). Hacen falta temas nuevos, mejor tipo A/C con cita literal.
 - 2026-12-21 · no-sirvo-para-vender · tipo B · publicado https://www.instagram.com/reel/DhODwlWIGIb/ (guion con "prueba": true, salida marca reel_de_prueba: false)
+
+## Análisis 22/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| audio-cinco-minutos | C | 22,8 s | 167 | 152 | 8,2 s | 36 % | 0 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| no-es-para-mi | C | 23,6 s | 117 | 103 | 7,5 s | 32 % | 0 |
+| me-lo-pienso | C | 23,7 s | 119 | 109 | 5,7 s | 24 % | 0 |
+| no-sirvo-para-vender (22 h, aún crece) | B | 26,1 s | 137 | 108 | 8,6 s | 33 % | 0 |
+- Los otros 9 reels no cambian. 13 reels con 24 h: C ya iguala a A (C: 23, 103, 109, 152; A mediana 109 con 2 hundidos); «No es para mí» cierra en 103 y 32 %.
+- «No sirvo para vender» (aún <24 h) es el primer B que funciona: 108 de alcance y 33 % visto (los otros B: 12 y 42). Lo que cambia: objeción con cita literal + chasco en la 1.ª frase y otra persona que reacciona en la 2.ª escena. Se confirma que pesa más el gancho que el tipo.
+- Compartidos, guardados y comentarios siguen a cero (3 seguidores).
+- Hoy: último tema pendiente (C, «resultados en una semana»; los 2 últimos fueron C y B). Mismo molde: cita literal + chasco en la 1.ª frase («Ya llevo una semana. Y no ha hablado con nadie»), 2.ª escena con otra persona que reacciona (la hermana pregunta «¿con cuántas personas has hablado?»), frases más cortas (objetivo ~21 s) y «Etiqueta al impaciente del grupo».
+- Aviso: temas.md se queda SIN temas. Mañana hace falta lista nueva (mejor objeciones con cita literal, tipo A/C).
