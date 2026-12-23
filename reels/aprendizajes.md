@@ -205,3 +205,4 @@
 - «Resultados en una semana» (<24 h) no arranca: 6 de alcance, aunque quien lo ve retiene mucho (51 %). Es el 3.er reel que se queda casi sin distribución («Eso no funciona», 3; «Cuando te rindes», 21) sin un patrón claro de gancho; puede ser reparto de Instagram al publicar como prueba. No cambio la línea por esto; lo vigilo.
 - Compartidos, guardados y comentarios siguen a cero (3 seguidores).
 - Hoy: temas.md estaba vacío → añado 7 temas nuevos (objeciones con cita literal, A/C). Los 2 últimos fueron C y B → toca A: «No tengo tiempo». Mismo molde ganador (cita literal + chasco en la 1.ª frase, el amigo que pregunta «¿cuántos viste?» en la 2.ª), frases muy cortas (objetivo ~20–22 s) y cierre «Envíaselo a quien siempre dice que no tiene tiempo».
+- 2026-12-23 · no-tengo-tiempo · tipo A (publicado normal: Instagram rechazó el modo prueba, error 2207081 de permisos)

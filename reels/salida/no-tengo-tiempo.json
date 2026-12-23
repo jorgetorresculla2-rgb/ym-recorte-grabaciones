@@ -3,5 +3,9 @@
  "voz_nombre": null,
  "slug": "no-tengo-tiempo",
  "duracion": 24.2,
- "generado": "2026-12-23 15:44 UTC"
+ "generado": "2026-12-23 15:44 UTC",
+ "publicado": "2026-12-23 18:10 UTC",
+ "permalink": "https://www.instagram.com/reel/DhTPT_khHw_/",
+ "reel_de_prueba": false,
+ "nota": "permalink añadido a mano: el workflow publicó pero no pudo hacer push"
 }
