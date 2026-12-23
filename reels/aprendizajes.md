@@ -192,3 +192,16 @@
 - Hoy: último tema pendiente (C, «resultados en una semana»; los 2 últimos fueron C y B). Mismo molde: cita literal + chasco en la 1.ª frase («Ya llevo una semana. Y no ha hablado con nadie»), 2.ª escena con otra persona que reacciona (la hermana pregunta «¿con cuántas personas has hablado?»), frases más cortas (objetivo ~21 s) y «Etiqueta al impaciente del grupo».
 - Aviso: temas.md se queda SIN temas. Mañana hace falta lista nueva (mejor objeciones con cita literal, tipo A/C).
 - 22/12/2026 · resultados-en-una-semana · tipo C · publicado https://www.instagram.com/reel/DhQojtSBvEs/ (guion con "prueba": true pero el workflow lo registró como reel_de_prueba: false).
+
+## Análisis 23/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| audio-cinco-minutos | C | 22,8 s | 167 | 152 | 8,2 s | 36 % | 0 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| no-sirvo-para-vender | B | 26,1 s | 137 | 108 | 8,6 s | 33 % | 0 |
+| no-es-para-mi | C | 23,6 s | 117 | 103 | 7,5 s | 32 % | 0 |
+| resultados-en-una-semana (22 h, aún crece) | C | 22,1 s | 10 | 6 | 11,2 s | 51 % | 0 |
+- Los otros 10 reels no cambian. 14 reels con 24 h: «No sirvo para vender» cierra en 108 y 33 % y confirma que el molde (cita literal + chasco en la 1.ª frase + otra persona que reacciona en la 2.ª) funciona también en tipo B. Por tipo: A mediana 109 (2 hundidos), C 23/103/109/152, B 12/42/108.
+- «Resultados en una semana» (<24 h) no arranca: 6 de alcance, aunque quien lo ve retiene mucho (51 %). Es el 3.er reel que se queda casi sin distribución («Eso no funciona», 3; «Cuando te rindes», 21) sin un patrón claro de gancho; puede ser reparto de Instagram al publicar como prueba. No cambio la línea por esto; lo vigilo.
+- Compartidos, guardados y comentarios siguen a cero (3 seguidores).
+- Hoy: temas.md estaba vacío → añado 7 temas nuevos (objeciones con cita literal, A/C). Los 2 últimos fueron C y B → toca A: «No tengo tiempo». Mismo molde ganador (cita literal + chasco en la 1.ª frase, el amigo que pregunta «¿cuántos viste?» en la 2.ª), frases muy cortas (objetivo ~20–22 s) y cierre «Envíaselo a quien siempre dice que no tiene tiempo».

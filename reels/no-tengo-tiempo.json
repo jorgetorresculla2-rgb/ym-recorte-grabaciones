@@ -1,0 +1,44 @@
+{
+ "slug": "no-tengo-tiempo",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "«No tengo tiempo»… y anoche vio tres capítulos seguidos. 📺\n\nCasi nunca falta tiempo: falta decidir dónde lo pones. Un mensaje, una pregunta, un seguimiento al día. Pequeño, pero cada día.\n\n📲 Envíaselo a quien siempre dice que no tiene tiempo (con cariño).\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #mentalidad #redesdemercadeo #habitos",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["«NO TENGO", "TIEMPO»"],
+   "etiqueta": "Y VIO TRES CAPÍTULOS SEGUIDOS",
+   "personajes": [{"quien": "luis", "cara": "worried"}],
+   "voz": "Dice: no tengo tiempo. Y anoche vio tres capítulos seguidos."
+  },
+  {
+   "fondo": "home",
+   "contador": {"texto": "CAPÍTULOS ANOCHE", "de": 0, "a": 3},
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}],
+   "destacar": ["cuántos", "Silencio"],
+   "voz": "Su amigo le pregunta: ¿cuántos viste? Tres. Silencio."
+  },
+  {
+   "fondo": "stage",
+   "personajes": [{"quien": "ana", "cara": "smile"}],
+   "destacar": ["tiempo", "pones"],
+   "voz": "No le falta tiempo. Le falta decidir dónde lo pone."
+  },
+  {
+   "fondo": "night",
+   "burbujas": true,
+   "personajes": [{"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["mensaje", "cada día"],
+   "voz": "Un mensaje, una pregunta, un seguimiento. Pequeño, pero cada día."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ENVÍASELO AL «NO TENGO TIEMPO»",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Envíaselo a quien siempre dice que no tiene tiempo. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}

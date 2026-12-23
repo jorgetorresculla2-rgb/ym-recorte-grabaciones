@@ -14,3 +14,10 @@
 - [x] (16/12) A · «Eso no funciona»… ¿lo intentaste o te lo contaron? -> eso-no-funciona
 - [x] (22/12) C · Tipos de networkers #3: el que quiere resultados en una semana -> resultados-en-una-semana
 - [x] (18/12) A · Lo que tu sponsor no te dice cuando te rindes -> cuando-te-rindes
+- [x] (23/12) A · «No tengo tiempo»… y anoche vio tres capítulos seguidos -> no-tengo-tiempo
+- [ ] C · Tipos de networkers #4: el que manda el enlace sin saludar
+- [ ] A · «Eso es para gente con muchos contactos»: qué contestar sin enfadarte
+- [ ] C · El error de llenar tu muro solo de publicaciones del negocio
+- [ ] A · «Ya lo probé una vez y no funcionó»: lo que cambia la segunda vez
+- [ ] C · Tipos de networkers #5: el que escribe a todos el mismo mensaje copiado
+- [ ] A · «¿Y eso no es vender a tus amigos?»: qué contestar
