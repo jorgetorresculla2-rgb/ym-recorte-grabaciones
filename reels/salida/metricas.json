@@ -1,13 +1,26 @@
 {
- "actualizado": "2026-12-22 15:42 UTC",
+ "actualizado": "2026-12-23 05:55 UTC",
  "cuenta": {
   "id": "17841434579287403",
   "followers_count": 3,
-  "media_count": 14,
+  "media_count": 15,
   "username": "networkexplicado"
  },
  "error_media": null,
  "reels": [
+  {
+   "fecha": "2026-12-22T17:53:34+0000",
+   "enlace": "https://www.instagram.com/reel/DhQojtSBvEs/",
+   "titulo": "«Ya llevo una semana»… y todavía no ha hablado con nadie. 🙃",
+   "likes": 0,
+   "comentarios": 0,
+   "views": 10,
+   "reach": 6,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 11193
+  },
   {
    "fecha": "2026-12-21T17:53:33+0000",
    "enlace": "https://www.instagram.com/reel/DhODwlWIGIb/",
