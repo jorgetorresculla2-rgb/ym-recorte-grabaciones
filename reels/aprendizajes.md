@@ -220,3 +220,4 @@
 - Hipótesis (2 datos, sin confirmar): los dos últimos abren en 3.ª persona («Dice: …») y se quedan sin alcance; los 5 que pasan de 100 abren hablándote a ti («Te dicen…», «Le mandas…», «Se lo explicas…», «Dices…»). No cambio la línea; vuelvo a la 2.ª persona.
 - Hoy: primer tema pendiente (C, «el que manda el enlace sin saludar»; los 2 últimos fueron C y A). Copio el molde del reel con más alcance («Le mandas un audio… Y te contesta con un pulgar»): «Le mandas un enlace sin saludar. Y te deja en visto.», 2.ª escena con otra persona que reacciona (Ana lo deja en visto), objetivo ~21 s y «Etiqueta a quien manda enlaces sin saludar».
 - 2026-12-24 · enlace-sin-saludar · tipo C
+- 2026-12-24 · enlace-sin-saludar · tipo C (publicado normal, sin modo prueba: https://www.instagram.com/reel/DhVyNN1M9dA/)
