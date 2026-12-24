@@ -1,0 +1,44 @@
+{
+ "slug": "enlace-sin-saludar",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "Le mandas un enlace sin saludar… y te deja en visto. 👀\n\nNadie abre un enlace de alguien que no le ha preguntado ni cómo está. Primero la persona, luego la información: un saludo de verdad y una pregunta.\n\n🏷️ Etiqueta a quien manda enlaces sin decir hola (con cariño).\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #ventas #redesdemercadeo #comunicacion",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["UN ENLACE", "SIN SALUDAR"],
+   "etiqueta": "#4 · Y TE DEJA EN VISTO",
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}],
+   "voz": "Le mandas un enlace sin saludar. Y te deja en visto."
+  },
+  {
+   "fondo": "home",
+   "burbujas": true,
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}, {"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["hola", "visto"],
+   "voz": "A Ana le llega un enlace de Luis. Ni un hola. Lo mira… y lo deja en visto."
+  },
+  {
+   "fondo": "stage",
+   "preguntas": true,
+   "personajes": [{"quien": "ana", "cara": "smile", "movil": true}],
+   "destacar": ["persona", "pregunta"],
+   "voz": "Primero la persona. Un saludo de verdad y una pregunta: ¿cómo estás?"
+  },
+  {
+   "fondo": "night",
+   "personajes": [{"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["pide"],
+   "voz": "El enlace, solo cuando te lo pide."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ETIQUETA AL DE LOS ENLACES",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Etiqueta a quien manda enlaces sin saludar. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}

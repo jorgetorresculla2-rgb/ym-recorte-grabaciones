@@ -206,3 +206,17 @@
 - Compartidos, guardados y comentarios siguen a cero (3 seguidores).
 - Hoy: temas.md estaba vacío → añado 7 temas nuevos (objeciones con cita literal, A/C). Los 2 últimos fueron C y B → toca A: «No tengo tiempo». Mismo molde ganador (cita literal + chasco en la 1.ª frase, el amigo que pregunta «¿cuántos viste?» en la 2.ª), frases muy cortas (objetivo ~20–22 s) y cierre «Envíaselo a quien siempre dice que no tiene tiempo».
 - 2026-12-23 · no-tengo-tiempo · tipo A (publicado normal: Instagram rechazó el modo prueba, error 2207081 de permisos)
+
+## Análisis 24/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| audio-cinco-minutos | C | 22,8 s | 167 | 152 | 8,2 s | 36 % | 0 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| no-sirvo-para-vender | B | 26,1 s | 140 | 110 | 8,5 s | 33 % | 0 |
+| resultados-en-una-semana | C | 22,1 s | 10 | 6 | 11,2 s | 51 % | 0 |
+| no-tengo-tiempo (22 h, aún crece) | A | 24,2 s | 25 | 17 | 8,7 s | 36 % | 5,9 (1.er comentario) |
+- 15 reels con 24 h; los demás no cambian. «Resultados en una semana» cierra en 6 de alcance: 4.º reel casi sin distribución.
+- «No tengo tiempo» (<24 h) también arranca flojo (17), aunque retiene bien (36 %) y trae el primer comentario de la cuenta.
+- Hipótesis (2 datos, sin confirmar): los dos últimos abren en 3.ª persona («Dice: …») y se quedan sin alcance; los 5 que pasan de 100 abren hablándote a ti («Te dicen…», «Le mandas…», «Se lo explicas…», «Dices…»). No cambio la línea; vuelvo a la 2.ª persona.
+- Hoy: primer tema pendiente (C, «el que manda el enlace sin saludar»; los 2 últimos fueron C y A). Copio el molde del reel con más alcance («Le mandas un audio… Y te contesta con un pulgar»): «Le mandas un enlace sin saludar. Y te deja en visto.», 2.ª escena con otra persona que reacciona (Ana lo deja en visto), objetivo ~21 s y «Etiqueta a quien manda enlaces sin saludar».
+- 2026-12-24 · enlace-sin-saludar · tipo C
