@@ -1,13 +1,26 @@
 {
- "actualizado": "2026-12-23 15:42 UTC",
+ "actualizado": "2026-12-24 05:56 UTC",
  "cuenta": {
   "id": "17841434579287403",
-  "followers_count": 3,
-  "media_count": 15,
+  "followers_count": 6,
+  "media_count": 16,
   "username": "networkexplicado"
  },
  "error_media": null,
  "reels": [
+  {
+   "fecha": "2026-12-23T18:10:40+0000",
+   "enlace": "https://www.instagram.com/reel/DhTPT_khHw_/",
+   "titulo": "«No tengo tiempo»… y anoche vio tres capítulos seguidos. 📺",
+   "likes": 1,
+   "comentarios": 1,
+   "views": 21,
+   "reach": 14,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 9623
+  },
   {
    "fecha": "2026-12-22T17:53:34+0000",
    "enlace": "https://www.instagram.com/reel/DhQojtSBvEs/",
@@ -27,12 +40,12 @@
    "titulo": "«Yo no sirvo para vender»… y llevas toda la vida recomendando. 🤷",
    "likes": 2,
    "comentarios": 0,
-   "views": 137,
-   "reach": 108,
+   "views": 140,
+   "reach": 110,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 8568
+   "ig_reels_avg_watch_time": 8547
   },
   {
    "fecha": "2026-12-20T17:53:30+0000",
@@ -66,12 +79,12 @@
    "titulo": "Le dices a tu sponsor «lo dejo»… y hay algo que no te dice. 🤫",
    "likes": 0,
    "comentarios": 0,
-   "views": 28,
-   "reach": 21,
+   "views": 32,
+   "reach": 22,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5350
+   "ig_reels_avg_watch_time": 6012
   },
   {
    "fecha": "2026-12-17T17:53:13+0000",
@@ -118,12 +131,12 @@
    "titulo": "¿Por qué existe el network marketing? Porque tú ya lo haces… sin saberlo. 🍿",
    "likes": 1,
    "comentarios": 0,
-   "views": 25,
-   "reach": 12,
+   "views": 27,
+   "reach": 14,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 7078
+   "ig_reels_avg_watch_time": 6305
   },
   {
    "fecha": "2026-12-13T17:53:29+0000",
@@ -157,12 +170,12 @@
    "titulo": "Tipos de networkers #1: el que se está «preparando» 📚",
    "likes": 1,
    "comentarios": 0,
-   "views": 32,
-   "reach": 23,
+   "views": 34,
+   "reach": 24,
    "shares": 1,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 5888
+   "ig_reels_avg_watch_time": 5701
   },
   {
    "fecha": "2026-12-10T21:02:14+0000",
@@ -170,12 +183,12 @@
    "titulo": "¿Por qué abrir un bar es «valiente»… y probar el network es «ingenuo»? 🤔",
    "likes": 1,
    "comentarios": 0,
-   "views": 138,
-   "reach": 110,
+   "views": 139,
+   "reach": 111,
    "shares": 0,
    "saved": 1,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 7861
+   "ig_reels_avg_watch_time": 7814
   },
   {
    "fecha": "2026-12-10T17:53:20+0000",
@@ -184,7 +197,7 @@
    "likes": 1,
    "comentarios": 0,
    "views": 51,
-   "reach": 42,
+   "reach": 43,
    "shares": 0,
    "saved": 1,
    "total_interactions": 2,
@@ -194,14 +207,14 @@
    "fecha": "2026-12-08T17:55:13+0000",
    "enlace": "https://www.instagram.com/reel/DgslnsjgctG/",
    "titulo": "¿Por qué tu familia no te apoya… y un desconocido sí? 💔",
-   "likes": 5,
+   "likes": 6,
    "comentarios": 0,
-   "views": 134,
-   "reach": 120,
+   "views": 135,
+   "reach": 121,
    "shares": 2,
    "saved": 0,
-   "total_interactions": 7,
-   "ig_reels_avg_watch_time": 6223
+   "total_interactions": 8,
+   "ig_reels_avg_watch_time": 6364
   }
  ]
 }
