@@ -234,4 +234,4 @@
 - «Enlace sin saludar» (<24 h) ya es el reel con MÁS alcance de la cuenta (183) tras volver a abrir en 2.ª persona («Le mandas…»). Refuerza la hipótesis de ayer: los que abren en 3.ª persona («Dice: …») se quedan sin reparto; los 6 que pasan de 100 te hablan a ti. Lo tomo como regla de trabajo.
 - Por tipo no hay ganador claro (A y C parecidos); manda el gancho. Compartidos y guardados siguen a cero.
 - Hoy: primer tema pendiente (A, «muchos contactos»; los 2 últimos fueron C y A). Molde ganador: 2.ª persona + cita literal + chasco en la 1.ª frase («Te dicen: eso es para gente con muchos contactos. Y lo dicen con el móvil lleno.»), 2.ª escena con otra persona que reacciona (le preguntas cuántos tiene: trescientos), objetivo ~22 s y «Envíaselo a quien cree que no conoce a nadie».
-- Aviso: en temas.md quedan 4 temas (3 C… y 1 A); conviene añadir más A pronto.
+- Aviso: en temas.md quedan 4 temas (2 A y 2 C); conviene ir añadiendo más.
