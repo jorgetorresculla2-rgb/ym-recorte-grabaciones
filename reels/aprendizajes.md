@@ -235,3 +235,4 @@
 - Por tipo no hay ganador claro (A y C parecidos); manda el gancho. Compartidos y guardados siguen a cero.
 - Hoy: primer tema pendiente (A, «muchos contactos»; los 2 últimos fueron C y A). Molde ganador: 2.ª persona + cita literal + chasco en la 1.ª frase («Te dicen: eso es para gente con muchos contactos. Y lo dicen con el móvil lleno.»), 2.ª escena con otra persona que reacciona (le preguntas cuántos tiene: trescientos), objetivo ~22 s y «Envíaselo a quien cree que no conoce a nadie».
 - Aviso: en temas.md quedan 4 temas (2 A y 2 C); conviene ir añadiendo más.
+- 2026-12-25 · eso-es-para-contactos · tipo A (publicado normal, sin modo prueba: https://www.instagram.com/reel/DhYW89uBcI5/)
