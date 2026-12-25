@@ -1,0 +1,44 @@
+{
+ "slug": "eso-es-para-contactos",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "«Eso es para gente con muchos contactos»… y lo dice con el móvil lleno. 📱\n\nNo hace falta conocer a mucha gente: hace falta hablar con la gente que ya conoces, de una en una. Contesta sin enfadarte y empieza por la primera.\n\n📲 Envíaselo a quien cree que no conoce a nadie (con cariño).\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #mentalidad #redesdemercadeo #comunicacion",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["«ES PARA GENTE", "CON CONTACTOS»"],
+   "etiqueta": "Y LO DICE CON EL MÓVIL LLENO",
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}],
+   "voz": "Te dicen: eso es para gente con muchos contactos. Y lo dicen con el móvil lleno."
+  },
+  {
+   "fondo": "home",
+   "contador": {"texto": "CONTACTOS EN SU MÓVIL", "de": 0, "a": 300},
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}, {"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["cuántos", "Trescientos"],
+   "voz": "Le preguntas: ¿cuántos tienes ahí? Mira el móvil. Trescientos."
+  },
+  {
+   "fondo": "stage",
+   "personajes": [{"quien": "ana", "cara": "smile"}],
+   "destacar": ["mucha gente", "ya conoces"],
+   "voz": "No hace falta conocer a mucha gente. Hace falta hablar con la que ya conoces."
+  },
+  {
+   "fondo": "night",
+   "burbujas": true,
+   "personajes": [{"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["enfadarte", "una"],
+   "voz": "Contesta sin enfadarte: yo tampoco conocía a tantos. Empecé de una en una."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ENVÍASELO AL «NO CONOZCO A NADIE»",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Envíaselo a quien cree que no conoce a nadie. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}

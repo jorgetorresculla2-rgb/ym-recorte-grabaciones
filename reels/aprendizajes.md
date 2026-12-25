@@ -221,3 +221,17 @@
 - Hoy: primer tema pendiente (C, «el que manda el enlace sin saludar»; los 2 últimos fueron C y A). Copio el molde del reel con más alcance («Le mandas un audio… Y te contesta con un pulgar»): «Le mandas un enlace sin saludar. Y te deja en visto.», 2.ª escena con otra persona que reacciona (Ana lo deja en visto), objetivo ~21 s y «Etiqueta a quien manda enlaces sin saludar».
 - 2026-12-24 · enlace-sin-saludar · tipo C
 - 2026-12-24 · enlace-sin-saludar · tipo C (publicado normal, sin modo prueba: https://www.instagram.com/reel/DhVyNN1M9dA/)
+
+## Análisis 25/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| audio-cinco-minutos | C | 22,8 s | 167 | 152 | 8,2 s | 36 % | 0 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| no-sirvo-para-vender | B | 26,1 s | 140 | 110 | 8,5 s | 33 % | 0 |
+| no-tengo-tiempo | A | 24,2 s | 25 | 17 | 8,7 s | 36 % | 5,9 (1 comentario) |
+| enlace-sin-saludar (22 h, aún crece) | C | 22,2 s | 212 | 183 | 7,2 s | 33 % | 0 |
+- 16 reels con 24 h; «No tengo tiempo» cierra en 17 de alcance. Los demás no cambian (6 seguidores).
+- «Enlace sin saludar» (<24 h) ya es el reel con MÁS alcance de la cuenta (183) tras volver a abrir en 2.ª persona («Le mandas…»). Refuerza la hipótesis de ayer: los que abren en 3.ª persona («Dice: …») se quedan sin reparto; los 6 que pasan de 100 te hablan a ti. Lo tomo como regla de trabajo.
+- Por tipo no hay ganador claro (A y C parecidos); manda el gancho. Compartidos y guardados siguen a cero.
+- Hoy: primer tema pendiente (A, «muchos contactos»; los 2 últimos fueron C y A). Molde ganador: 2.ª persona + cita literal + chasco en la 1.ª frase («Te dicen: eso es para gente con muchos contactos. Y lo dicen con el móvil lleno.»), 2.ª escena con otra persona que reacciona (le preguntas cuántos tiene: trescientos), objetivo ~22 s y «Envíaselo a quien cree que no conoce a nadie».
+- Aviso: en temas.md quedan 4 temas (3 C… y 1 A); conviene añadir más A pronto.
