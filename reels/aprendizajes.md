@@ -251,3 +251,4 @@
 - Hoy: primer tema pendiente (C, «muro solo de negocio»; los 2 últimos fueron C y A). Molde ganador (2.ª persona + chasco en la 1.ª frase: «Subes otra publicación del negocio. Y tu primo te deja de seguir.»), otra persona que reacciona en la 2.ª escena (Ana entra en tu perfil y pasa de largo), escenas 3 y 4 más cortas (objetivo ~20 s) y «Etiqueta a quien solo publica del negocio».
 - Aviso: en temas.md quedan 3 temas (2 A y 1 C); conviene añadir más.
 - 2026-12-26 · muro-solo-negocio · tipo C
+- 2026-12-26 · muro-solo-negocio · tipo C (publicado normal, sin modo prueba: https://www.instagram.com/reel/Dha7v3kpOsq/)
