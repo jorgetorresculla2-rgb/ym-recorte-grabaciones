@@ -1,25 +1,38 @@
 {
- "actualizado": "2026-12-25 15:42 UTC",
+ "actualizado": "2026-12-26 05:48 UTC",
  "cuenta": {
   "id": "17841434579287403",
   "followers_count": 6,
-  "media_count": 17,
+  "media_count": 18,
   "username": "networkexplicado"
  },
  "error_media": null,
  "reels": [
   {
-   "fecha": "2026-12-24T17:54:04+0000",
-   "enlace": "https://www.instagram.com/reel/DhVyNN1M9dA/",
-   "titulo": "Le mandas un enlace sin saludar… y te deja en visto. 👀",
+   "fecha": "2026-12-25T17:53:38+0000",
+   "enlace": "https://www.instagram.com/reel/DhYW89uBcI5/",
+   "titulo": "«Eso es para gente con muchos contactos»… y lo dice con el móvil lleno. 📱",
    "likes": 0,
    "comentarios": 0,
-   "views": 212,
-   "reach": 183,
+   "views": 122,
+   "reach": 112,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7234
+   "ig_reels_avg_watch_time": 7373
+  },
+  {
+   "fecha": "2026-12-24T17:54:04+0000",
+   "enlace": "https://www.instagram.com/reel/DhVyNN1M9dA/",
+   "titulo": "Le mandas un enlace sin saludar… y te deja en visto. 👀",
+   "likes": 1,
+   "comentarios": 0,
+   "views": 239,
+   "reach": 211,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6913
   },
   {
    "fecha": "2026-12-23T18:10:40+0000",
