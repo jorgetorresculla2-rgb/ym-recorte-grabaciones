@@ -1,0 +1,43 @@
+{
+ "slug": "muro-solo-negocio",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "Subes otra publicación del negocio… y tu primo te deja de seguir. 📵\n\nLa gente sigue a personas, no a anuncios. Enseña tu día, lo que aprendes y lo que te hace reír; el negocio, de vez en cuando.\n\n🏷️ Etiqueta a quien solo publica del negocio (con cariño).\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #redessociales #redesdemercadeo #marcapersonal",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["TU MURO", "SOLO DE NEGOCIO"],
+   "etiqueta": "Y TU PRIMO TE DEJA DE SEGUIR",
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}],
+   "voz": "Subes otra publicación del negocio. Y tu primo te deja de seguir."
+  },
+  {
+   "fondo": "home",
+   "burbujas": true,
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}, {"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["negocio", "pasa"],
+   "voz": "Ana entra en tu perfil. Negocio, negocio, negocio. Y pasa de largo."
+  },
+  {
+   "fondo": "stage",
+   "personajes": [{"quien": "ana", "cara": "smile"}],
+   "destacar": ["personas", "anuncios"],
+   "voz": "La gente sigue a personas, no a anuncios."
+  },
+  {
+   "fondo": "night",
+   "personajes": [{"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["tu día", "de vez en cuando"],
+   "voz": "Enseña tu día y lo que aprendes. El negocio, de vez en cuando."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ETIQUETA AL DEL MURO DE ANUNCIOS",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Etiqueta a quien solo publica del negocio. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}

@@ -236,3 +236,18 @@
 - Hoy: primer tema pendiente (A, «muchos contactos»; los 2 últimos fueron C y A). Molde ganador: 2.ª persona + cita literal + chasco en la 1.ª frase («Te dicen: eso es para gente con muchos contactos. Y lo dicen con el móvil lleno.»), 2.ª escena con otra persona que reacciona (le preguntas cuántos tiene: trescientos), objetivo ~22 s y «Envíaselo a quien cree que no conoce a nadie».
 - Aviso: en temas.md quedan 4 temas (2 A y 2 C); conviene ir añadiendo más.
 - 2026-12-25 · eso-es-para-contactos · tipo A (publicado normal, sin modo prueba: https://www.instagram.com/reel/DhYW89uBcI5/)
+
+## Análisis 26/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| enlace-sin-saludar | C | 22,2 s | 239 | 211 | 6,9 s | 31 % | 0 |
+| audio-cinco-minutos | C | 22,8 s | 167 | 152 | 8,2 s | 36 % | 0 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| no-sirvo-para-vender | B | 26,1 s | 140 | 110 | 8,5 s | 33 % | 0 |
+| eso-es-para-contactos (22 h, aún crece) | A | 24,3 s | 125 | 115 | 7,4 s | 30 % | 0 |
+- 17 reels con 24 h; los demás no cambian (6 seguidores). «Enlace sin saludar» cierra en 211: récord de la cuenta.
+- «Eso es para contactos» (<24 h) ya pasa de 100 (115) abriendo en 2.ª persona («Te dicen…»). Van 7 de 7 reels en 2.ª persona por encima de 100 y los 2 en 3.ª persona hundidos: se mantiene como regla.
+- Los dos C más cortos (22 s) son los dos con más alcance. El % visto sigue en 30–36 % (unos 7–8 s): la gente se va tras la 1.ª–2.ª escena. Compartidos y guardados siguen a cero.
+- Hoy: primer tema pendiente (C, «muro solo de negocio»; los 2 últimos fueron C y A). Molde ganador (2.ª persona + chasco en la 1.ª frase: «Subes otra publicación del negocio. Y tu primo te deja de seguir.»), otra persona que reacciona en la 2.ª escena (Ana entra en tu perfil y pasa de largo), escenas 3 y 4 más cortas (objetivo ~20 s) y «Etiqueta a quien solo publica del negocio».
+- Aviso: en temas.md quedan 3 temas (2 A y 1 C); conviene añadir más.
+- 2026-12-26 · muro-solo-negocio · tipo C
