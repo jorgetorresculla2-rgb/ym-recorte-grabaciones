@@ -18,6 +18,6 @@
 - [x] (24/12) C · Tipos de networkers #4: el que manda el enlace sin saludar -> enlace-sin-saludar
 - [x] (25/12) A · «Eso es para gente con muchos contactos»: qué contestar sin enfadarte -> eso-es-para-contactos
 - [x] (26/12) C · El error de llenar tu muro solo de publicaciones del negocio -> muro-solo-negocio
-- [ ] A · «Ya lo probé una vez y no funcionó»: lo que cambia la segunda vez
+- [x] (27/12) A · «Ya lo probé una vez y no funcionó»: lo que cambia la segunda vez -> ya-lo-probe
 - [ ] C · Tipos de networkers #5: el que escribe a todos el mismo mensaje copiado
 - [ ] A · «¿Y eso no es vender a tus amigos?»: qué contestar

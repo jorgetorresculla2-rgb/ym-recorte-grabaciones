@@ -252,3 +252,17 @@
 - Aviso: en temas.md quedan 3 temas (2 A y 1 C); conviene añadir más.
 - 2026-12-26 · muro-solo-negocio · tipo C
 - 2026-12-26 · muro-solo-negocio · tipo C (publicado normal, sin modo prueba: https://www.instagram.com/reel/Dha7v3kpOsq/)
+
+## Análisis 27/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| enlace-sin-saludar | C | 22,2 s | 239 | 212 | 6,9 s | 31 % | 0 |
+| audio-cinco-minutos | C | 22,8 s | 167 | 152 | 8,2 s | 36 % | 0 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| eso-es-para-contactos | A | 24,3 s | 125 | 115 | 7,4 s | 30 % | 0 |
+| muro-solo-negocio (22 h, aún crece) | C | 22,7 s | 129 | 107 | 7,3 s | 32 % | 0 |
+- 18 reels con 24 h; los demás no cambian (6 seguidores). «Eso es para contactos» cierra en 115 y 30 %.
+- «Muro solo de negocio» (<24 h) ya pasa de 100 abriendo en 2.ª persona: van 8 de 8 en 2.ª persona por encima de 100. Regla de trabajo confirmada.
+- Lo que no mejora: el tiempo visto se queda clavado en 7–8 s (30–36 %) y compartidos/guardados siguen a cero. La gente se va al terminar la 2.ª escena.
+- Hoy: primer tema pendiente (A, «Ya lo probé»; los 2 últimos fueron C y A). Molde ganador (2.ª persona + cita literal + chasco en la 1.ª frase: «Te dicen: ya lo probé y no funcionó. Y nadie le enseñó cómo.»), 2.ª escena con otra persona que pregunta («¿y quién te enseñó?»), y CAMBIO: escenas 3 y 4 de una sola frase muy corta para bajar a ~20 s y que los 7–8 s vistos sean un % mayor. Cierre con «Envíaselo» a alguien concreto (quien lo probó una vez).
+- Aviso: en temas.md quedan 2 temas (1 A y 1 C); conviene añadir más.
