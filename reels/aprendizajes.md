@@ -266,4 +266,4 @@
 - Lo que no mejora: el tiempo visto se queda clavado en 7–8 s (30–36 %) y compartidos/guardados siguen a cero. La gente se va al terminar la 2.ª escena.
 - Hoy: primer tema pendiente (A, «Ya lo probé»; los 2 últimos fueron C y A). Molde ganador (2.ª persona + cita literal + chasco en la 1.ª frase: «Te dicen: ya lo probé y no funcionó. Y nadie le enseñó cómo.»), 2.ª escena con otra persona que pregunta («¿y quién te enseñó?»), y CAMBIO: escenas 3 y 4 de una sola frase muy corta para bajar a ~20 s y que los 7–8 s vistos sean un % mayor. Cierre con «Envíaselo» a alguien concreto (quien lo probó una vez).
 - Aviso: en temas.md quedan 2 temas (1 A y 1 C); conviene añadir más.
-- 2026-12-27 · ya-lo-probe · tipo A (generado: 21,2 s, pendiente de publicar a las 19:00)
+- 2026-12-27 · ya-lo-probe · tipo A (publicado 18:53 España, 20,6 s; ojo: salió con reel_de_prueba false aunque el guion tenía prueba true) https://www.instagram.com/reel/Dhdghs9gRnm/
