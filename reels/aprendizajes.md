@@ -282,3 +282,4 @@
 - Hoy: primer tema pendiente (C, «mismo mensaje copiado»; los 2 últimos fueron C y A, ningún tipo destaca). Mismo molde: 2.ª persona + chasco en la 1.ª frase («Mandas el mismo mensaje a todos. Y todos notan que es copiado.»), 2.ª escena con Ana que reacciona («¿a cuántos se lo habrá mandado?»), escenas 3 y 4 de una sola frase corta (objetivo ~20 s) y «Etiqueta a quien manda el mismo mensaje a todos».
 - Añado 5 temas nuevos a temas.md (objeciones y errores, A/C).
 
+- 2026-12-28 · mismo-mensaje-copiado · tipo C · publicado https://www.instagram.com/reel/DhgFaD6tNuq/ (21,4 s; salida marca reel_de_prueba: false aunque el guion lleva prueba: true)
