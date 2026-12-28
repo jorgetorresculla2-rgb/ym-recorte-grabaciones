@@ -267,3 +267,18 @@
 - Hoy: primer tema pendiente (A, «Ya lo probé»; los 2 últimos fueron C y A). Molde ganador (2.ª persona + cita literal + chasco en la 1.ª frase: «Te dicen: ya lo probé y no funcionó. Y nadie le enseñó cómo.»), 2.ª escena con otra persona que pregunta («¿y quién te enseñó?»), y CAMBIO: escenas 3 y 4 de una sola frase muy corta para bajar a ~20 s y que los 7–8 s vistos sean un % mayor. Cierre con «Envíaselo» a alguien concreto (quien lo probó una vez).
 - Aviso: en temas.md quedan 2 temas (1 A y 1 C); conviene añadir más.
 - 2026-12-27 · ya-lo-probe · tipo A (publicado 18:53 España, 20,6 s; ojo: salió con reel_de_prueba false aunque el guion tenía prueba true) https://www.instagram.com/reel/Dhdghs9gRnm/
+
+## Análisis 28/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| enlace-sin-saludar | C | 22,2 s | 239 | 212 | 6,9 s | 31 % | 0 |
+| audio-cinco-minutos | C | 22,8 s | 167 | 152 | 8,2 s | 36 % | 0 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| muro-solo-negocio | C | 22,7 s | 129 | 108 | 7,3 s | 32 % | 0 |
+| ya-lo-probe (22 h, aún crece) | A | 20,6 s | 148 | 122 | 8,3 s | 40 % | 0 |
+- 19 reels con 24 h; los demás no cambian (6 seguidores). «Muro solo de negocio» cierra en 108 y 32 %: 9 de 9 reels en 2.ª persona por encima de 100.
+- «Ya lo probé» (<24 h, el más corto: 20,6 s) va ya en 122 de alcance y 40 % visto, el mejor % con reparto normal tras pirámide. Los segundos vistos siguen en ~8 s, pero al acortar el vídeo sube el %. Primer dato a favor del cambio de ayer (escenas 3 y 4 de una frase); lo repito sin cambiar la línea.
+- Lo que no mejora: compartidos, guardados y comentarios siguen a cero.
+- Hoy: primer tema pendiente (C, «mismo mensaje copiado»; los 2 últimos fueron C y A, ningún tipo destaca). Mismo molde: 2.ª persona + chasco en la 1.ª frase («Mandas el mismo mensaje a todos. Y todos notan que es copiado.»), 2.ª escena con Ana que reacciona («¿a cuántos se lo habrá mandado?»), escenas 3 y 4 de una sola frase corta (objetivo ~20 s) y «Etiqueta a quien manda el mismo mensaje a todos».
+- Añado 5 temas nuevos a temas.md (objeciones y errores, A/C).
+

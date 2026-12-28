@@ -1,0 +1,43 @@
+{
+ "slug": "mismo-mensaje-copiado",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "Mandas el mismo mensaje a todos… y todos notan que es copiado. 📋\n\nNadie contesta a un mensaje que podría ser para cualquiera. Escribe a una persona, no a una lista: su nombre y algo que solo sea suyo.\n\n🏷️ Etiqueta al rey del copia y pega (con cariño).\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #comunicacion #redesdemercadeo #prospeccion",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["EL MISMO MENSAJE", "A TODOS"],
+   "etiqueta": "#5 · Y TODOS LO NOTAN",
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}],
+   "voz": "Mandas el mismo mensaje a todos. Y todos notan que es copiado."
+  },
+  {
+   "fondo": "home",
+   "burbujas": true,
+   "personajes": [{"quien": "luis", "cara": "worried", "movil": true}, {"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["crack", "cuántos"],
+   "voz": "A Ana le llega: hola, crack. Y piensa: ¿a cuántos se lo habrá mandado?"
+  },
+  {
+   "fondo": "stage",
+   "personajes": [{"quien": "ana", "cara": "smile"}],
+   "destacar": ["persona", "lista"],
+   "voz": "Escribe a una persona, no a una lista."
+  },
+  {
+   "fondo": "night",
+   "personajes": [{"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["nombre", "suyo"],
+   "voz": "Su nombre y algo que solo sea suyo."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ETIQUETA AL DEL COPIA Y PEGA",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Etiqueta a quien manda el mismo mensaje a todos. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}
