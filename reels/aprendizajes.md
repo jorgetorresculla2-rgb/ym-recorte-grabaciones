@@ -283,3 +283,16 @@
 - Añado 5 temas nuevos a temas.md (objeciones y errores, A/C).
 
 - 2026-12-28 · mismo-mensaje-copiado · tipo C · publicado https://www.instagram.com/reel/DhgFaD6tNuq/ (21,4 s; salida marca reel_de_prueba: false aunque el guion lleva prueba: true)
+
+## Análisis 29/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| enlace-sin-saludar | C | 22,2 s | 239 | 212 | 6,9 s | 31 % | 0 |
+| audio-cinco-minutos | C | 22,8 s | 167 | 152 | 8,2 s | 36 % | 0 |
+| ya-lo-probe | A | 20,6 s | 151 | 125 | 8,2 s | 40 % | 0 |
+| eso-es-una-piramide | A | 25,9 s | 138 | 116 | 10,5 s | 41 % | 0,9 |
+| mismo-mensaje-copiado (22 h, aún crece) | C | 21,4 s | 53 | 46 | 7,6 s | 36 % | 0 |
+- 20 reels con 24 h; los demás no cambian (6 seguidores). «Ya lo probé» cierra en 125 y 40 %: el reel corto (20,6 s) con escenas 3 y 4 de una frase confirma que acortar sube el % visto con los mismos ~8 s vistos.
+- «Mismo mensaje copiado» (<24 h) arranca más flojo (46; los buenos van por ~100 el primer día) aunque retiene bien (36 %). Posible motivo, sin confirmar: su portada llevaba «#5» de serie (los «Tipos de networkers» numerados han llegado poco: el #1, 24). Un dato: no cambio la línea, pero hoy portada sin número.
+- Compartidos, guardados y comentarios siguen a cero.
+- Hoy: primer tema pendiente (A, «¿Eso no es vender a tus amigos?»; los 2 últimos fueron C y A, ningún tipo destaca). Calco «Ya lo probé»: «Te dicen: X. Y ayer…» con el chasco en la 1.ª frase, 2.ª escena con Ana que pregunta («cuando me recomendaste tu dentista, ¿me vendiste algo?»), escenas 3 y 4 de una frase, objetivo ~20 s y «Envíaselo a quien cree que esto es vender a sus amigos».

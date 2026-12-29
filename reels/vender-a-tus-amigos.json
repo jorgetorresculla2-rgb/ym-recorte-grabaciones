@@ -1,0 +1,42 @@
+{
+ "slug": "vender-a-tus-amigos",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "Te dicen: «eso es vender a tus amigos»… y ayer te recomendaron su restaurante favorito. 🍝\n\nVender es insistir. Recomendar es contar lo que a ti te sirve y dejar que el otro decida. Quien quiere, pregunta.\n\n📩 Envíaselo a quien cree que esto es vender a sus amigos.\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #mentalidad #redesdemercadeo #recomendar",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["«¿ESO NO ES VENDER", "A TUS AMIGOS?»"],
+   "etiqueta": "¿Y AYER QUÉ TE RECOMENDARON?",
+   "personajes": [{"quien": "luis", "cara": "worried"}],
+   "voz": "Te dicen: eso es vender a tus amigos. Y ayer te recomendaron su restaurante favorito."
+  },
+  {
+   "fondo": "home",
+   "personajes": [{"quien": "luis", "cara": "worried"}, {"quien": "ana", "cara": "neutral"}],
+   "destacar": ["dentista", "vendiste"],
+   "voz": "Ana le pregunta: cuando me recomendaste tu dentista, ¿me vendiste algo? Luis duda. No."
+  },
+  {
+   "fondo": "stage",
+   "personajes": [{"quien": "ana", "cara": "smile"}],
+   "destacar": ["insistir", "contar"],
+   "voz": "Vender es insistir. Recomendar es contar."
+  },
+  {
+   "fondo": "night",
+   "personajes": [{"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["quiere", "pregunta"],
+   "voz": "Y quien quiere, pregunta."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ENVÍASELO A QUIEN LO DUDA",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Envíaselo a quien cree que esto es vender a sus amigos. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}
