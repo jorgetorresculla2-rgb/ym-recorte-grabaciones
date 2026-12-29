@@ -296,3 +296,4 @@
 - «Mismo mensaje copiado» (<24 h) arranca más flojo (46; los buenos van por ~100 el primer día) aunque retiene bien (36 %). Posible motivo, sin confirmar: su portada llevaba «#5» de serie (los «Tipos de networkers» numerados han llegado poco: el #1, 24). Un dato: no cambio la línea, pero hoy portada sin número.
 - Compartidos, guardados y comentarios siguen a cero.
 - Hoy: primer tema pendiente (A, «¿Eso no es vender a tus amigos?»; los 2 últimos fueron C y A, ningún tipo destaca). Calco «Ya lo probé»: «Te dicen: X. Y ayer…» con el chasco en la 1.ª frase, 2.ª escena con Ana que pregunta («cuando me recomendaste tu dentista, ¿me vendiste algo?»), escenas 3 y 4 de una frase, objetivo ~20 s y «Envíaselo a quien cree que esto es vender a sus amigos».
+- 2026-12-29 · vender-a-tus-amigos · A · publicado https://www.instagram.com/reel/DhiqfuqO0Ay/ (guion con prueba:true, pero salida dice reel_de_prueba:false)
