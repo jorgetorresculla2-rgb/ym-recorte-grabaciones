@@ -309,3 +309,4 @@
 - «Vender a tus amigos» (<24 h) alcanza bien (109) pero retiene solo 25 %: salió en 24 s (objetivo 20) con 1.ª frase y 2.ª escena largas. Frente a «Ya lo probé» (20,6 s, 40 %), confirma: frases largas = menos % visto con los mismos ~6–8 s.
 - Compartidos, guardados y comentarios siguen a cero.
 - Hoy: primer tema pendiente (C, «hablar tú todo el rato»; los 2 últimos fueron C y A, ningún tipo destaca). Molde de «Ya lo probé» con frases aún más cortas: 1.ª frase con chasco («Hablas tú diez minutos seguidos. Y no le has preguntado nada.»), 2.ª escena de una frase con Ana que reacciona («ya te diré»), escenas 3 y 4 de 5–6 palabras, portada sin número de serie, objetivo ~19–20 s y «Etiqueta a quien habla sin parar».
+- 2026-12-30: hablar-todo-el-rato (C) publicado — https://www.instagram.com/reel/DhlPGK_uisb/ (17,6 s; guion con prueba:true pero salida reel_de_prueba:false)
