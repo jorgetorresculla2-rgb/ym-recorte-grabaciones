@@ -1,0 +1,42 @@
+{
+ "slug": "hablar-todo-el-rato",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "Hablas tú diez minutos seguidos… y no le has preguntado nada. 🗣️\n\nEn la primera conversación gana quien escucha. Pregunta primero, escucha el doble y habla de lo que a la otra persona le importa.\n\n🏷️ Etiqueta a quien habla sin parar (con cariño).\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #comunicacion #redesdemercadeo #escucha",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": ["HABLAS TÚ", "TODO EL RATO"],
+   "etiqueta": "¿Y QUÉ LE HAS PREGUNTADO?",
+   "personajes": [{"quien": "luis", "cara": "smile"}],
+   "voz": "Hablas tú diez minutos seguidos. Y no le has preguntado nada."
+  },
+  {
+   "fondo": "home",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "neutral", "movil": true}],
+   "destacar": ["móvil", "diré"],
+   "voz": "Ana asiente, mira el móvil y te dice: ya te diré."
+  },
+  {
+   "fondo": "stage",
+   "personajes": [{"quien": "ana", "cara": "smile"}],
+   "destacar": ["Pregunta", "doble"],
+   "voz": "Pregunta primero. Escucha el doble."
+  },
+  {
+   "fondo": "night",
+   "personajes": [{"quien": "luis", "cara": "neutral"}],
+   "destacar": ["escuchan"],
+   "voz": "La gente vuelve a quien la escucha."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ETIQUETA AL QUE NO PARA DE HABLAR",
+   "personajes": [{"quien": "luis", "cara": "smile"}, {"quien": "ana", "cara": "smile", "movil": true}],
+   "voz": "Etiqueta a quien habla sin parar. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}

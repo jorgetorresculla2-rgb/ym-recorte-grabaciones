@@ -297,3 +297,15 @@
 - Compartidos, guardados y comentarios siguen a cero.
 - Hoy: primer tema pendiente (A, «¿Eso no es vender a tus amigos?»; los 2 últimos fueron C y A, ningún tipo destaca). Calco «Ya lo probé»: «Te dicen: X. Y ayer…» con el chasco en la 1.ª frase, 2.ª escena con Ana que pregunta («cuando me recomendaste tu dentista, ¿me vendiste algo?»), escenas 3 y 4 de una frase, objetivo ~20 s y «Envíaselo a quien cree que esto es vender a sus amigos».
 - 2026-12-29 · vender-a-tus-amigos · A · publicado https://www.instagram.com/reel/DhiqfuqO0Ay/ (guion con prueba:true, pero salida dice reel_de_prueba:false)
+
+## Análisis 30/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| enlace-sin-saludar | C | 22,2 s | 239 | 212 | 6,9 s | 31 % | 0 |
+| ya-lo-probe | A | 20,6 s | 151 | 125 | 8,2 s | 40 % | 0 |
+| mismo-mensaje-copiado | C | 21,4 s | 63 | 54 | 7,2 s | 34 % | 0 |
+| vender-a-tus-amigos (22 h, aún crece) | A | 24,0 s | 112 | 109 | 6,1 s | 25 % | 0 |
+- 21 reels con 24 h; los demás no cambian (6 seguidores). «Mismo mensaje copiado» cierra en 54 de alcance con 34 % visto: el único de 2.ª persona que no pasa de 100 (llevaba «#5» en la portada; sigue sin confirmar).
+- «Vender a tus amigos» (<24 h) alcanza bien (109) pero retiene solo 25 %: salió en 24 s (objetivo 20) con 1.ª frase y 2.ª escena largas. Frente a «Ya lo probé» (20,6 s, 40 %), confirma: frases largas = menos % visto con los mismos ~6–8 s.
+- Compartidos, guardados y comentarios siguen a cero.
+- Hoy: primer tema pendiente (C, «hablar tú todo el rato»; los 2 últimos fueron C y A, ningún tipo destaca). Molde de «Ya lo probé» con frases aún más cortas: 1.ª frase con chasco («Hablas tú diez minutos seguidos. Y no le has preguntado nada.»), 2.ª escena de una frase con Ana que reacciona («ya te diré»), escenas 3 y 4 de 5–6 palabras, portada sin número de serie, objetivo ~19–20 s y «Etiqueta a quien habla sin parar».

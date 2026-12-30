@@ -21,7 +21,7 @@
 - [x] (27/12) A · «Ya lo probé una vez y no funcionó»: lo que cambia la segunda vez -> ya-lo-probe
 - [x] (28/12) C · Tipos de networkers #5: el que escribe a todos el mismo mensaje copiado -> mismo-mensaje-copiado
 - [x] (29/12) A · «¿Y eso no es vender a tus amigos?»: qué contestar -> vender-a-tus-amigos
-- [ ] C · El error de hablar tú todo el rato en la primera conversación
+- [x] (30/12) C · El error de hablar tú todo el rato en la primera conversación -> hablar-todo-el-rato
 - [ ] A · «Eso es para gente con labia»: qué contestar
 - [ ] C · Tipos de networkers #6: el que solo escribe cuando necesita algo
 - [ ] A · «Ya soy muy mayor para empezar algo nuevo»: qué contestar
