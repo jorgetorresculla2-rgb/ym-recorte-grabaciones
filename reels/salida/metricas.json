@@ -1,13 +1,26 @@
 {
- "actualizado": "2026-12-30 15:43 UTC",
+ "actualizado": "2026-12-31 05:58 UTC",
  "cuenta": {
   "id": "17841434579287403",
   "followers_count": 6,
-  "media_count": 22,
+  "media_count": 23,
   "username": "networkexplicado"
  },
  "error_media": null,
  "reels": [
+  {
+   "fecha": "2026-12-30T17:55:14+0000",
+   "enlace": "https://www.instagram.com/reel/DhlPGK_uisb/",
+   "titulo": "Hablas tú diez minutos seguidos… y no le has preguntado nada. 🗣️",
+   "likes": 1,
+   "comentarios": 0,
+   "views": 46,
+   "reach": 38,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 4351
+  },
   {
    "fecha": "2026-12-29T17:56:55+0000",
    "enlace": "https://www.instagram.com/reel/DhiqfuqO0Ay/",
