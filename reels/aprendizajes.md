@@ -322,3 +322,4 @@
 - «Hablar todo el rato» (<24 h) pasa de 100 abriendo en 2.ª persona (10 de 11 por encima de 100), pero al bajar a 17,6 s los segundos vistos caen a 5,7 y el % no sube (33 %). El punto dulce parece ~20 s («Ya lo probé», 40 %): no acortar más de ahí.
 - Compartidos, guardados y comentarios siguen a cero.
 - Hoy: primer tema pendiente (A, «gente con labia»; los 2 últimos fueron C y A, ningún tipo destaca). Calco exacto de «Ya lo probé»: «Te dicen: X. Y …» con el chasco en la 1.ª frase, 2.ª escena con Ana que pregunta, escenas 3 y 4 de una frase, objetivo ~20 s (no menos) y «Envíaselo a quien cree que le falta labia».
+- 2026-12-31 · gente-con-labia · A · publicado https://www.instagram.com/reel/Dhnz6vJhXUd/ (22,3 s; guion con prueba:true pero salida reel_de_prueba:false)
