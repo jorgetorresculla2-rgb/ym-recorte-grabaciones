@@ -310,3 +310,15 @@
 - Compartidos, guardados y comentarios siguen a cero.
 - Hoy: primer tema pendiente (C, «hablar tú todo el rato»; los 2 últimos fueron C y A, ningún tipo destaca). Molde de «Ya lo probé» con frases aún más cortas: 1.ª frase con chasco («Hablas tú diez minutos seguidos. Y no le has preguntado nada.»), 2.ª escena de una frase con Ana que reacciona («ya te diré»), escenas 3 y 4 de 5–6 palabras, portada sin número de serie, objetivo ~19–20 s y «Etiqueta a quien habla sin parar».
 - 2026-12-30: hablar-todo-el-rato (C) publicado — https://www.instagram.com/reel/DhlPGK_uisb/ (17,6 s; guion con prueba:true pero salida reel_de_prueba:false)
+
+## Análisis 31/12
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| enlace-sin-saludar | C | 22,2 s | 239 | 212 | 6,9 s | 31 % | 0 |
+| ya-lo-probe | A | 20,6 s | 151 | 125 | 8,2 s | 40 % | 0 |
+| vender-a-tus-amigos | A | 24,0 s | 112 | 109 | 6,1 s | 25 % | 0 |
+| hablar-todo-el-rato (22 h, aún crece) | C | 17,6 s | 123 | 106 | 5,7 s | 33 % | 0 |
+- 22 reels con 24 h; los demás no cambian (6 seguidores). «Vender a tus amigos» cierra en 109 y 25 %: frases largas y 24 s retienen peor.
+- «Hablar todo el rato» (<24 h) pasa de 100 abriendo en 2.ª persona (10 de 11 por encima de 100), pero al bajar a 17,6 s los segundos vistos caen a 5,7 y el % no sube (33 %). El punto dulce parece ~20 s («Ya lo probé», 40 %): no acortar más de ahí.
+- Compartidos, guardados y comentarios siguen a cero.
+- Hoy: primer tema pendiente (A, «gente con labia»; los 2 últimos fueron C y A, ningún tipo destaca). Calco exacto de «Ya lo probé»: «Te dicen: X. Y …» con el chasco en la 1.ª frase, 2.ª escena con Ana que pregunta, escenas 3 y 4 de una frase, objetivo ~20 s (no menos) y «Envíaselo a quien cree que le falta labia».
