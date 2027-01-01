@@ -23,6 +23,11 @@
 - [x] (29/12) A · «¿Y eso no es vender a tus amigos?»: qué contestar -> vender-a-tus-amigos
 - [x] (30/12) C · El error de hablar tú todo el rato en la primera conversación -> hablar-todo-el-rato
 - [x] (31/12) A · «Eso es para gente con labia»: qué contestar -> gente-con-labia
-- [ ] C · Tipos de networkers #6: el que solo escribe cuando necesita algo
+- [x] (1/1) C · Tipos de networkers #6: el que solo escribe cuando necesita algo -> solo-cuando-necesitas
 - [ ] A · «Ya soy muy mayor para empezar algo nuevo»: qué contestar
 - [ ] C · El error de contestar una objeción discutiendo
+- [ ] A · «Eso es para jóvenes que no tienen nada que perder»: qué contestar
+- [ ] C · El error de desaparecer después de la primera conversación
+- [ ] A · «¿Y tú ya has tenido resultados?»: qué contestar sin mentir ni venirte abajo
+- [ ] C · El error de invitar por mensaje a alguien con quien no hablas desde hace años
+- [ ] A · «Primero quiero ver si a ti te funciona»: qué contestar

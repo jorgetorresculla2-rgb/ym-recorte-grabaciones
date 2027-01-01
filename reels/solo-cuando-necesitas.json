@@ -1,0 +1,91 @@
+{
+ "slug": "solo-cuando-necesitas",
+ "publicar": false,
+ "prueba": true,
+ "voz_id": "40ded5e9651a43a58b77f72699b95688",
+ "caption": "Solo le escribes cuando necesitas algo… y ya sabe lo que viene. 📱\n\nLa confianza no se pide de golpe: se riega poco a poco. Un mensaje sin pedir nada vale más que diez con prisa.\n\n📩 Etiqueta a quien solo escribe cuando necesita algo.\n👇 Comenta GUÍA y te mando por privado la guía gratis «Los 7 errores del networker nuevo».\nSígueme para más.\n\n#networkmarketing #multinivel #emprendimiento #mentalidad #redesdemercadeo #relaciones",
+ "escenas": [
+  {
+   "tipo": "portada",
+   "titulo": [
+    "SOLO LE ESCRIBES",
+    "SI NECESITAS ALGO"
+   ],
+   "etiqueta": "¿Y EL RESTO DEL AÑO?",
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "worried",
+     "movil": true
+    }
+   ],
+   "voz": "Solo le escribes cuando necesitas algo. Y ya sabe lo que viene."
+  },
+  {
+   "fondo": "home",
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "neutral"
+    },
+    {
+     "quien": "ana",
+     "cara": "worried",
+     "movil": true
+    }
+   ],
+   "destacar": [
+    "suspira",
+    "vez"
+   ],
+   "voz": "Ana ve tu nombre y suspira: ¿qué querrá esta vez?"
+  },
+  {
+   "fondo": "stage",
+   "personajes": [
+    {
+     "quien": "ana",
+     "cara": "smile"
+    }
+   ],
+   "destacar": [
+    "confianza",
+    "riega"
+   ],
+   "voz": "La confianza no se pide. Se riega."
+  },
+  {
+   "fondo": "night",
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "smile",
+     "movil": true
+    }
+   ],
+   "destacar": [
+    "hoy",
+    "nada"
+   ],
+   "voz": "Escríbele hoy. Sin pedirle nada."
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "COMENTA «GUÍA»",
+   "sub": "Y te mando la guía gratis.",
+   "mini": "ETIQUETA AL QUE SOLO PIDE",
+   "personajes": [
+    {
+     "quien": "luis",
+     "cara": "smile"
+    },
+    {
+     "quien": "ana",
+     "cara": "smile",
+     "movil": true
+    }
+   ],
+   "voz": "Etiqueta a quien solo escribe cuando necesita algo. Y comenta GUÍA: te mando los siete errores del networker nuevo."
+  }
+ ]
+}

@@ -323,3 +323,17 @@
 - Compartidos, guardados y comentarios siguen a cero.
 - Hoy: primer tema pendiente (A, «gente con labia»; los 2 últimos fueron C y A, ningún tipo destaca). Calco exacto de «Ya lo probé»: «Te dicen: X. Y …» con el chasco en la 1.ª frase, 2.ª escena con Ana que pregunta, escenas 3 y 4 de una frase, objetivo ~20 s (no menos) y «Envíaselo a quien cree que le falta labia».
 - 2026-12-31 · gente-con-labia · A · publicado https://www.instagram.com/reel/Dhnz6vJhXUd/ (22,3 s; guion con prueba:true pero salida reel_de_prueba:false)
+
+## Análisis 01/01
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| enlace-sin-saludar | C | 22,2 s | 239 | 212 | 6,9 s | 31 % | 0 |
+| ya-lo-probe | A | 20,6 s | 151 | 125 | 8,2 s | 40 % | 0 |
+| hablar-todo-el-rato | C | 17,6 s | 123 | 106 | 5,7 s | 33 % | 0 |
+| gente-con-labia (22 h, aún crece) | A | 22,3 s | 153 | 132 | 7,7 s | 35 % | 0 |
+- 23 reels con 24 h; los demás no cambian (6 seguidores). «Hablar todo el rato» cierra en 106 y 33 %: bajar a 17,6 s no sube el %.
+- «Gente con labia» (<24 h), calco de «Ya lo probé», ya es el 3.º con más alcance el primer día (132) y retiene 35 %: 11 de 12 reels en 2.ª persona por encima de 100. El molde funciona; el punto dulce sigue en ~20–22 s.
+- Compartidos, guardados y comentarios siguen a cero: el cierre todavía no genera envíos.
+- Hoy: primer tema pendiente (C, «el que solo escribe cuando necesita algo»; los 2 últimos fueron C y A, ningún tipo destaca). Mismo molde, portada SIN «Tipos de networkers #6»: 2.ª persona + chasco en la 1.ª frase («Solo le escribes cuando necesitas algo. Y ya sabe lo que viene.»), 2.ª escena con Ana que reacciona («¿qué querrá esta vez?»), escenas 3 y 4 de una frase, objetivo ~20 s y «Etiqueta a quien solo escribe cuando necesita algo».
+- Añado 5 temas nuevos a temas.md (objeciones y errores, A/C).
+
