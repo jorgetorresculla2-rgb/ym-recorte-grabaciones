@@ -337,3 +337,4 @@
 - Hoy: primer tema pendiente (C, «el que solo escribe cuando necesita algo»; los 2 últimos fueron C y A, ningún tipo destaca). Mismo molde, portada SIN «Tipos de networkers #6»: 2.ª persona + chasco en la 1.ª frase («Solo le escribes cuando necesitas algo. Y ya sabe lo que viene.»), 2.ª escena con Ana que reacciona («¿qué querrá esta vez?»), escenas 3 y 4 de una frase, objetivo ~20 s y «Etiqueta a quien solo escribe cuando necesita algo».
 - Añado 5 temas nuevos a temas.md (objeciones y errores, A/C).
 
+- 2027-01-01 · solo-cuando-necesitas · tipo C · publicado (https://www.instagram.com/reel/DhqY2kHlN4s/); ojo: salió con reel_de_prueba=false aunque el guion tenía prueba=true.
