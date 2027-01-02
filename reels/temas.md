@@ -24,7 +24,7 @@
 - [x] (30/12) C · El error de hablar tú todo el rato en la primera conversación -> hablar-todo-el-rato
 - [x] (31/12) A · «Eso es para gente con labia»: qué contestar -> gente-con-labia
 - [x] (1/1) C · Tipos de networkers #6: el que solo escribe cuando necesita algo -> solo-cuando-necesitas
-- [ ] A · «Ya soy muy mayor para empezar algo nuevo»: qué contestar
+- [x] (2/1) A · «Ya soy muy mayor para empezar algo nuevo»: qué contestar -> muy-mayor
 - [ ] C · El error de contestar una objeción discutiendo
 - [ ] A · «Eso es para jóvenes que no tienen nada que perder»: qué contestar
 - [ ] C · El error de desaparecer después de la primera conversación

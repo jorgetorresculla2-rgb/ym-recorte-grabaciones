@@ -338,3 +338,15 @@
 - Añado 5 temas nuevos a temas.md (objeciones y errores, A/C).
 
 - 2027-01-01 · solo-cuando-necesitas · tipo C · publicado (https://www.instagram.com/reel/DhqY2kHlN4s/); ojo: salió con reel_de_prueba=false aunque el guion tenía prueba=true.
+
+## Análisis 02/01
+| Reel | Tipo | Dur. | Visualiz. | Alcance | Visto medio | % visto | (comp+guard+com)/100 alcance |
+|---|---|---|---|---|---|---|---|
+| enlace-sin-saludar | C | 22,2 s | 239 | 212 | 6,9 s | 31 % | 0 |
+| gente-con-labia | A | 22,3 s | 153 | 133 | 7,7 s | 35 % | 0 |
+| ya-lo-probe | A | 20,6 s | 151 | 125 | 8,2 s | 40 % | 0 |
+| solo-cuando-necesitas (22 h, aún crece) | C | 19,9 s | 135 | 124 | 6,3 s | 31 % | 0 |
+- 24 reels con 24 h; los demás no cambian (6 seguidores). «Gente con labia» cierra en 133 y 35 %: el calco de «Ya lo probé» (chasco en la 1.ª frase, Ana pregunta, escenas 3-4 de una frase, ~20-22 s) es ya el 2.º mejor en alcance. El molde se confirma.
+- «Solo cuando necesitas» (<24 h), sin número de serie en la portada, ya pasa de 100 (124): apoya (sin confirmar) que el «#N» de serie frenaba. 12 de 13 reels en 2.ª persona por encima de 100. Los tipos A y C rinden parecido: sigo rotando.
+- Compartidos, guardados y comentarios siguen a cero: el «Envíaselo a…» aún no genera envíos.
+- Hoy: primer tema pendiente (A, «ya soy muy mayor»; los 2 últimos fueron A y C). Calco del molde con un chasco concreto en la 1.ª frase («Y el mes pasado aprendió a hacer videollamadas»), Ana pregunta «¿quién te lo enseñó?», escenas 3 y 4 de una frase, objetivo ~21 s y un destinatario concreto en el cierre («Envíaselo a quien cree que ya es tarde para aprender»).
